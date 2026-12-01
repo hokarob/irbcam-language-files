@@ -2588,55 +2588,55 @@ Placeholder text where users input scaling multiplier</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/ImportPath.qml" line="147"/>
+        <location filename="../../Sidebar/Assets/ImportPath.qml" line="146"/>
         <source>Paths</source>
         <extracomment>Collapsible item in tree view. This section contains public linear tracks</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/ImportPath.qml" line="149"/>
+        <location filename="../../Sidebar/Assets/ImportPath.qml" line="148"/>
         <source>My paths</source>
         <extracomment>Collapsible item in tree view. This section contains linear tracks made by this user</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/ImportPath.qml" line="151"/>
+        <location filename="../../Sidebar/Assets/ImportPath.qml" line="150"/>
         <source>Shared with me</source>
         <extracomment>Collapsible item in tree view. This section contains linear tracks that are shared with the user</extracomment>
         <translation type="unfinished">Compartilhado comigo</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/ImportPath.qml" line="219"/>
+        <location filename="../../Sidebar/Assets/ImportPath.qml" line="218"/>
         <source>The active subscription does not provide access to GCODE/APT parser. Click %1here%2 to manage subscriptions</source>
         <extracomment>Label. %1 = start of link, %2 = end of link</extracomment>
         <translation>A assinatura ativa não fornece acesso ao analisador GCODE/APT. Clique %1aqui%2 para gerenciar assinaturas</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/ImportPath.qml" line="232"/>
+        <location filename="../../Sidebar/Assets/ImportPath.qml" line="231"/>
         <source>Overwrite</source>
         <extracomment>Import button</extracomment>
         <translation type="unfinished">Sobrescrever</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/ImportPath.qml" line="269"/>
+        <location filename="../../Sidebar/Assets/ImportPath.qml" line="268"/>
         <source>Delete %1</source>
         <extracomment>Popup title. %1 = name of geometry</extracomment>
         <translation type="unfinished">Excluir %1</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/ImportPath.qml" line="271"/>
+        <location filename="../../Sidebar/Assets/ImportPath.qml" line="270"/>
         <source>Are you sure you want to delete path %1?</source>
         <extracomment>Popup content text. %1 = name of geometry</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/ImportPath.qml" line="297"/>
+        <location filename="../../Sidebar/Assets/ImportPath.qml" line="298"/>
         <source>Overwrite Path</source>
         <extracomment>Popup title: %1 = tool number</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/ImportPath.qml" line="299"/>
+        <location filename="../../Sidebar/Assets/ImportPath.qml" line="300"/>
         <source>Are you sure you want to overwrite path %1 with path %2?</source>
         <extracomment>Popup content text: %1 = name of geometry</extracomment>
         <translation type="unfinished"></translation>
@@ -2902,7 +2902,7 @@ Placeholder text in text imput: regex</extracomment>
     </message>
     <message>
         <location filename="../../Sidebar/Assets/ImportPath.qml" line="65"/>
-        <location filename="../../Sidebar/Assets/ImportPath.qml" line="234"/>
+        <location filename="../../Sidebar/Assets/ImportPath.qml" line="233"/>
         <source>Import</source>
         <extracomment>Title
 ----------
