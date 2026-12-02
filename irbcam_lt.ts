@@ -449,19 +449,19 @@
         <translation>Kelias turi turėti bent du taškus, kad būtų galima animuoti</translation>
     </message>
     <message>
-        <location filename="../../Views/AnimationBar.qml" line="158"/>
+        <location filename="../../Views/AnimationBar.qml" line="159"/>
         <source>Animation speed</source>
         <extracomment>Tool-tip. Animation speed setting</extracomment>
         <translation>Animacijos greitis</translation>
     </message>
     <message>
-        <location filename="../../Views/AnimationBar.qml" line="202"/>
+        <location filename="../../Views/AnimationBar.qml" line="204"/>
         <source>Visualization settings</source>
         <extracomment>Tool-tip for button</extracomment>
         <translation>Vizualizacijos nustatymai</translation>
     </message>
     <message>
-        <location filename="../../Views/AnimationBar.qml" line="212"/>
+        <location filename="../../Views/AnimationBar.qml" line="214"/>
         <source>This module contains unsaved changes</source>
         <extracomment>Tool tip text</extracomment>
         <translation>Šis modulis turi neišsaugotų pakeitimų</translation>
@@ -9760,25 +9760,25 @@ Spustelėkite dar kartą, kad perrašytumėte</translation>
 <context>
     <name>Sidebar</name>
     <message>
-        <location filename="../../Sidebar/Sidebar.qml" line="174"/>
+        <location filename="../../Sidebar/Sidebar.qml" line="179"/>
         <source>Remove shortcut</source>
         <extracomment>Context menu item, remove sidebar shortcut</extracomment>
         <translation>Pašalinti nuorodą</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Sidebar.qml" line="179"/>
+        <location filename="../../Sidebar/Sidebar.qml" line="184"/>
         <source>Reset to default</source>
         <extracomment>Context menu item, reset all sidebar shortcuts to default</extracomment>
         <translation>Atstatyti į numatytuosius</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Sidebar.qml" line="242"/>
+        <location filename="../../Sidebar/Sidebar.qml" line="247"/>
         <source>Back</source>
         <extracomment>Button: Navigate back</extracomment>
         <translation>Atgal</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Sidebar.qml" line="253"/>
+        <location filename="../../Sidebar/Sidebar.qml" line="258"/>
         <source>Project Wizard</source>
         <extracomment>Title</extracomment>
         <translation>Projekto vedlys</translation>
@@ -9792,7 +9792,7 @@ Spustelėkite dar kartą, kad perrašytumėte</translation>
         <translation type="obsolete">Baigti</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Sidebar.qml" line="261"/>
+        <location filename="../../Sidebar/Sidebar.qml" line="266"/>
         <source>Next</source>
         <extracomment>Button: Navigate to next view</extracomment>
         <translation>Kitas</translation>
@@ -9853,37 +9853,37 @@ Spustelėkite dar kartą, kad perrašytumėte</translation>
         <translation>Pasirinktinės geometrijos</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/src/sidebarmodel.cpp" line="263"/>
+        <location filename="../../Sidebar/src/sidebarmodel.cpp" line="257"/>
         <source>Optimizer</source>
         <extracomment>Title</extracomment>
         <translation>Optimizavimo priemonė</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/src/sidebarmodel.cpp" line="269"/>
+        <location filename="../../Sidebar/src/sidebarmodel.cpp" line="263"/>
         <source>Targets</source>
         <extracomment>Title</extracomment>
         <translation>Taškai</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/src/sidebarmodel.cpp" line="275"/>
+        <location filename="../../Sidebar/src/sidebarmodel.cpp" line="269"/>
         <source>Robot</source>
         <extracomment>Title</extracomment>
         <translation>Robot</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/src/sidebarmodel.cpp" line="281"/>
+        <location filename="../../Sidebar/src/sidebarmodel.cpp" line="275"/>
         <source>Rotary Table</source>
         <extracomment>Title</extracomment>
         <translation>Sukamasis stalas</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/src/sidebarmodel.cpp" line="287"/>
+        <location filename="../../Sidebar/src/sidebarmodel.cpp" line="281"/>
         <source>Tool</source>
         <extracomment>Title</extracomment>
         <translation>Įrankis</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/src/sidebarmodel.cpp" line="293"/>
+        <location filename="../../Sidebar/src/sidebarmodel.cpp" line="287"/>
         <source>Frames</source>
         <extracomment>Title</extracomment>
         <translation>Rėmai</translation>
@@ -10631,44 +10631,44 @@ Tai gali būti dėl to, kad išsaugota versija yra senesnė</translation>
 <context>
     <name>StationViewer</name>
     <message>
-        <location filename="../../../backend/src/stationviewer.cpp" line="340"/>
+        <location filename="../../../backend/src/stationviewer.cpp" line="339"/>
         <source>Failed to load visualization settings</source>
         <extracomment>Warning message</extracomment>
         <translation>Nepavyko įkelti vizualizacijos nustatymų</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/stationviewer.cpp" line="647"/>
+        <location filename="../../../backend/src/stationviewer.cpp" line="646"/>
         <source>Inverse kinematics could not be solved with this value (x=%1 mm)</source>
         <extracomment>Warning message: %1 = position in millimeters</extracomment>
         <translation>Atvirkštinė kinematika negalėjo būti išspręsta su šia reikšme (x=%1 mm)</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/stationviewer.cpp" line="665"/>
-        <location filename="../../../backend/src/stationviewer.cpp" line="683"/>
+        <location filename="../../../backend/src/stationviewer.cpp" line="664"/>
+        <location filename="../../../backend/src/stationviewer.cpp" line="682"/>
         <source>Inverse kinematics could not be solved with this value (y=%1 mm)</source>
         <extracomment>Warning message: %1 = position in millimeters</extracomment>
         <translation>Atvirkštinė kinematika negalėjo būti išspręsta su šia reikšme (y=%1 mm)</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/stationviewer.cpp" line="702"/>
+        <location filename="../../../backend/src/stationviewer.cpp" line="701"/>
         <source>Inverse kinematics could not be solved with this value (rz1=%1°)</source>
         <extracomment>Warning message: %1 = rotation in degrees</extracomment>
         <translation>Atvirkštinė kinematika negalėjo būti išspręsta šia reikšme (rz1=%1°)</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/stationviewer.cpp" line="722"/>
+        <location filename="../../../backend/src/stationviewer.cpp" line="721"/>
         <source>Inverse kinematics could not be solved with this value (ry=%1°)</source>
         <extracomment>Warning message: %1 = rotation in degrees</extracomment>
         <translation>Atvirkštinės kinematikos nepavyko išspręsti su šia reikšme (ry=%1°)</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/stationviewer.cpp" line="745"/>
+        <location filename="../../../backend/src/stationviewer.cpp" line="744"/>
         <source>Inverse kinematics could not be solved with this value (rz2=%1°)</source>
         <extracomment>Warning message: %1 = rotation in degrees</extracomment>
         <translation>Atvirkštinės kinematikos nepavyko išspręsti su šia reikšme (rz2=%1°)</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/stationviewer.cpp" line="1122"/>
+        <location filename="../../../backend/src/stationviewer.cpp" line="1121"/>
         <source>Animation aborted
 Target at 0 is unreachable</source>
         <extracomment>Warning message</extracomment>
@@ -10676,7 +10676,7 @@ Target at 0 is unreachable</source>
 Tikslas ties 0 yra nepasiekiamas</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/stationviewer.cpp" line="1277"/>
+        <location filename="../../../backend/src/stationviewer.cpp" line="1276"/>
         <source>Animation aborted
 Target at index %1 has zero velocity</source>
         <extracomment>Warning message. %1 = index of failed target</extracomment>
@@ -10684,7 +10684,7 @@ Target at index %1 has zero velocity</source>
 Taikinys ties indeksu %1 turi nulio greitį</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/stationviewer.cpp" line="1408"/>
+        <location filename="../../../backend/src/stationviewer.cpp" line="1407"/>
         <source>Animation aborted
 Target at index %1 is not solved</source>
         <extracomment>Warning message: %1 = index of target that failed</extracomment>
@@ -10692,7 +10692,7 @@ Target at index %1 is not solved</source>
 Tikslas indekse %1 nėra išspręstas</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/stationviewer.cpp" line="1613"/>
+        <location filename="../../../backend/src/stationviewer.cpp" line="1621"/>
         <source>Animation aborted
 Target is unreachable with the current configuration</source>
         <extracomment>Warning message</extracomment>

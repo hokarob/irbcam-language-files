@@ -484,19 +484,19 @@
         <translation>Banan måste innehålla minst två punkter för att animera</translation>
     </message>
     <message>
-        <location filename="../../Views/AnimationBar.qml" line="158"/>
+        <location filename="../../Views/AnimationBar.qml" line="159"/>
         <source>Animation speed</source>
         <extracomment>Tool-tip. Animation speed setting</extracomment>
         <translation>Animationshastighet</translation>
     </message>
     <message>
-        <location filename="../../Views/AnimationBar.qml" line="202"/>
+        <location filename="../../Views/AnimationBar.qml" line="204"/>
         <source>Visualization settings</source>
         <extracomment>Tool-tip for button</extracomment>
         <translation>Visualiseringsinställningar</translation>
     </message>
     <message>
-        <location filename="../../Views/AnimationBar.qml" line="212"/>
+        <location filename="../../Views/AnimationBar.qml" line="214"/>
         <source>This module contains unsaved changes</source>
         <extracomment>Tool tip text</extracomment>
         <translation>Denna modul innehåller osparade ändringar</translation>
@@ -11135,25 +11135,25 @@ Klicka igen för att skriva över</translation>
 <context>
     <name>Sidebar</name>
     <message>
-        <location filename="../../Sidebar/Sidebar.qml" line="174"/>
+        <location filename="../../Sidebar/Sidebar.qml" line="179"/>
         <source>Remove shortcut</source>
         <extracomment>Context menu item, remove sidebar shortcut</extracomment>
         <translation>Ta bort genväg</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Sidebar.qml" line="179"/>
+        <location filename="../../Sidebar/Sidebar.qml" line="184"/>
         <source>Reset to default</source>
         <extracomment>Context menu item, reset all sidebar shortcuts to default</extracomment>
         <translation>Återställ till standard</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Sidebar.qml" line="242"/>
+        <location filename="../../Sidebar/Sidebar.qml" line="247"/>
         <source>Back</source>
         <extracomment>Button: Navigate back</extracomment>
         <translation>Tillbaka</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Sidebar.qml" line="253"/>
+        <location filename="../../Sidebar/Sidebar.qml" line="258"/>
         <source>Project Wizard</source>
         <extracomment>Title</extracomment>
         <translation>Projektguiden</translation>
@@ -11167,7 +11167,7 @@ Klicka igen för att skriva över</translation>
         <translation type="vanished">Avsluta</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Sidebar.qml" line="261"/>
+        <location filename="../../Sidebar/Sidebar.qml" line="266"/>
         <source>Next</source>
         <extracomment>Button: Navigate to next view</extracomment>
         <translation>Nästa</translation>
@@ -11228,37 +11228,37 @@ Klicka igen för att skriva över</translation>
         <translation>Anpassade geometrier</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/src/sidebarmodel.cpp" line="263"/>
+        <location filename="../../Sidebar/src/sidebarmodel.cpp" line="257"/>
         <source>Optimizer</source>
         <extracomment>Title</extracomment>
         <translation>Optimera</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/src/sidebarmodel.cpp" line="269"/>
+        <location filename="../../Sidebar/src/sidebarmodel.cpp" line="263"/>
         <source>Targets</source>
         <extracomment>Title</extracomment>
         <translation>Mål</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/src/sidebarmodel.cpp" line="275"/>
+        <location filename="../../Sidebar/src/sidebarmodel.cpp" line="269"/>
         <source>Robot</source>
         <extracomment>Title</extracomment>
         <translation>Robot</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/src/sidebarmodel.cpp" line="281"/>
+        <location filename="../../Sidebar/src/sidebarmodel.cpp" line="275"/>
         <source>Rotary Table</source>
         <extracomment>Title</extracomment>
         <translation>Roterande bord</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/src/sidebarmodel.cpp" line="287"/>
+        <location filename="../../Sidebar/src/sidebarmodel.cpp" line="281"/>
         <source>Tool</source>
         <extracomment>Title</extracomment>
         <translation>Verktyg</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/src/sidebarmodel.cpp" line="293"/>
+        <location filename="../../Sidebar/src/sidebarmodel.cpp" line="287"/>
         <source>Frames</source>
         <extracomment>Title</extracomment>
         <translation>Ramar</translation>
@@ -12068,44 +12068,44 @@ Detta kan bero på att lagringen kommer från en äldre version av IRBCAM</trans
 <context>
     <name>StationViewer</name>
     <message>
-        <location filename="../../../backend/src/stationviewer.cpp" line="340"/>
+        <location filename="../../../backend/src/stationviewer.cpp" line="339"/>
         <source>Failed to load visualization settings</source>
         <extracomment>Warning message</extracomment>
         <translation>Kunde inte ladda visualiseringsinställningar</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/stationviewer.cpp" line="647"/>
+        <location filename="../../../backend/src/stationviewer.cpp" line="646"/>
         <source>Inverse kinematics could not be solved with this value (x=%1 mm)</source>
         <extracomment>Warning message: %1 = position in millimeters</extracomment>
         <translation>Invers kinematik kunde inte lösas med detta värde (x=%1 mm)</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/stationviewer.cpp" line="665"/>
-        <location filename="../../../backend/src/stationviewer.cpp" line="683"/>
+        <location filename="../../../backend/src/stationviewer.cpp" line="664"/>
+        <location filename="../../../backend/src/stationviewer.cpp" line="682"/>
         <source>Inverse kinematics could not be solved with this value (y=%1 mm)</source>
         <extracomment>Warning message: %1 = position in millimeters</extracomment>
         <translation>Invers kinematik kunde inte lösas med detta värde (y=%1 mm)</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/stationviewer.cpp" line="702"/>
+        <location filename="../../../backend/src/stationviewer.cpp" line="701"/>
         <source>Inverse kinematics could not be solved with this value (rz1=%1°)</source>
         <extracomment>Warning message: %1 = rotation in degrees</extracomment>
         <translation>Invers kinematik kunde inte lösas med detta värde (rz1=%1°)</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/stationviewer.cpp" line="722"/>
+        <location filename="../../../backend/src/stationviewer.cpp" line="721"/>
         <source>Inverse kinematics could not be solved with this value (ry=%1°)</source>
         <extracomment>Warning message: %1 = rotation in degrees</extracomment>
         <translation>Invers kinematik kunde inte lösas med detta värde (ry=%1°)</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/stationviewer.cpp" line="745"/>
+        <location filename="../../../backend/src/stationviewer.cpp" line="744"/>
         <source>Inverse kinematics could not be solved with this value (rz2=%1°)</source>
         <extracomment>Warning message: %1 = rotation in degrees</extracomment>
         <translation>Invers kinematik kunde inte lösas med detta värde (rz2=%1°)</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/stationviewer.cpp" line="1122"/>
+        <location filename="../../../backend/src/stationviewer.cpp" line="1121"/>
         <source>Animation aborted
 Target at 0 is unreachable</source>
         <extracomment>Warning message</extracomment>
@@ -12113,7 +12113,7 @@ Target at 0 is unreachable</source>
 Målet på 0 går inte att nå</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/stationviewer.cpp" line="1277"/>
+        <location filename="../../../backend/src/stationviewer.cpp" line="1276"/>
         <source>Animation aborted
 Target at index %1 has zero velocity</source>
         <extracomment>Warning message. %1 = index of failed target</extracomment>
@@ -12121,7 +12121,7 @@ Target at index %1 has zero velocity</source>
 Mål vid index %1 har noll hastighet</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/stationviewer.cpp" line="1408"/>
+        <location filename="../../../backend/src/stationviewer.cpp" line="1407"/>
         <source>Animation aborted
 Target at index %1 is not solved</source>
         <extracomment>Warning message: %1 = index of target that failed</extracomment>
@@ -12129,7 +12129,7 @@ Target at index %1 is not solved</source>
 Målet för index %1 är inte löst</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/stationviewer.cpp" line="1613"/>
+        <location filename="../../../backend/src/stationviewer.cpp" line="1621"/>
         <source>Animation aborted
 Target is unreachable with the current configuration</source>
         <extracomment>Warning message</extracomment>

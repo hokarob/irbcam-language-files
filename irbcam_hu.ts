@@ -440,19 +440,19 @@
         <translation>Az útvonalnak legalább két pontot kell tartalmaznia az animáláshoz</translation>
     </message>
     <message>
-        <location filename="../../Views/AnimationBar.qml" line="158"/>
+        <location filename="../../Views/AnimationBar.qml" line="159"/>
         <source>Animation speed</source>
         <extracomment>Tool-tip. Animation speed setting</extracomment>
         <translation>Animációs sebesség</translation>
     </message>
     <message>
-        <location filename="../../Views/AnimationBar.qml" line="202"/>
+        <location filename="../../Views/AnimationBar.qml" line="204"/>
         <source>Visualization settings</source>
         <extracomment>Tool-tip for button</extracomment>
         <translation>Vizualizációs beállítások</translation>
     </message>
     <message>
-        <location filename="../../Views/AnimationBar.qml" line="212"/>
+        <location filename="../../Views/AnimationBar.qml" line="214"/>
         <source>This module contains unsaved changes</source>
         <extracomment>Tool tip text</extracomment>
         <translation>Ez a modul nem mentett módosításokat tartalmaz</translation>
@@ -9813,25 +9813,25 @@ Kattintson újra a felülíráshoz</translation>
 <context>
     <name>Sidebar</name>
     <message>
-        <location filename="../../Sidebar/Sidebar.qml" line="174"/>
+        <location filename="../../Sidebar/Sidebar.qml" line="179"/>
         <source>Remove shortcut</source>
         <extracomment>Context menu item, remove sidebar shortcut</extracomment>
         <translation>Parancsikon eltávolítása</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Sidebar.qml" line="179"/>
+        <location filename="../../Sidebar/Sidebar.qml" line="184"/>
         <source>Reset to default</source>
         <extracomment>Context menu item, reset all sidebar shortcuts to default</extracomment>
         <translation>Visszaállítás alapértelmezettre</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Sidebar.qml" line="242"/>
+        <location filename="../../Sidebar/Sidebar.qml" line="247"/>
         <source>Back</source>
         <extracomment>Button: Navigate back</extracomment>
         <translation>Vissza</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Sidebar.qml" line="253"/>
+        <location filename="../../Sidebar/Sidebar.qml" line="258"/>
         <source>Project Wizard</source>
         <extracomment>Title</extracomment>
         <translation>Projekt varázsló</translation>
@@ -9845,7 +9845,7 @@ Kattintson újra a felülíráshoz</translation>
         <translation type="vanished">Befejez</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Sidebar.qml" line="261"/>
+        <location filename="../../Sidebar/Sidebar.qml" line="266"/>
         <source>Next</source>
         <extracomment>Button: Navigate to next view</extracomment>
         <translation>Következő</translation>
@@ -9906,37 +9906,37 @@ Kattintson újra a felülíráshoz</translation>
         <translation>Egyéni Geometriák</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/src/sidebarmodel.cpp" line="263"/>
+        <location filename="../../Sidebar/src/sidebarmodel.cpp" line="257"/>
         <source>Optimizer</source>
         <extracomment>Title</extracomment>
         <translation>Optimalizáló</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/src/sidebarmodel.cpp" line="269"/>
+        <location filename="../../Sidebar/src/sidebarmodel.cpp" line="263"/>
         <source>Targets</source>
         <extracomment>Title</extracomment>
         <translation>Célpontok</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/src/sidebarmodel.cpp" line="275"/>
+        <location filename="../../Sidebar/src/sidebarmodel.cpp" line="269"/>
         <source>Robot</source>
         <extracomment>Title</extracomment>
         <translation>Robot</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/src/sidebarmodel.cpp" line="281"/>
+        <location filename="../../Sidebar/src/sidebarmodel.cpp" line="275"/>
         <source>Rotary Table</source>
         <extracomment>Title</extracomment>
         <translation>Forgóasztal</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/src/sidebarmodel.cpp" line="287"/>
+        <location filename="../../Sidebar/src/sidebarmodel.cpp" line="281"/>
         <source>Tool</source>
         <extracomment>Title</extracomment>
         <translation>Kiválasztás</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/src/sidebarmodel.cpp" line="293"/>
+        <location filename="../../Sidebar/src/sidebarmodel.cpp" line="287"/>
         <source>Frames</source>
         <extracomment>Title</extracomment>
         <translation>Keretek</translation>
@@ -10684,44 +10684,44 @@ Ez azért lehet, mert a mentés egy régebbi verzióból származik</translation
 <context>
     <name>StationViewer</name>
     <message>
-        <location filename="../../../backend/src/stationviewer.cpp" line="340"/>
+        <location filename="../../../backend/src/stationviewer.cpp" line="339"/>
         <source>Failed to load visualization settings</source>
         <extracomment>Warning message</extracomment>
         <translation>Nem sikerült betölteni a vizualizációs beállításokat</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/stationviewer.cpp" line="647"/>
+        <location filename="../../../backend/src/stationviewer.cpp" line="646"/>
         <source>Inverse kinematics could not be solved with this value (x=%1 mm)</source>
         <extracomment>Warning message: %1 = position in millimeters</extracomment>
         <translation>Az inverz kinematikát nem sikerült megoldani ezzel az értékkel (x=%1 mm)</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/stationviewer.cpp" line="665"/>
-        <location filename="../../../backend/src/stationviewer.cpp" line="683"/>
+        <location filename="../../../backend/src/stationviewer.cpp" line="664"/>
+        <location filename="../../../backend/src/stationviewer.cpp" line="682"/>
         <source>Inverse kinematics could not be solved with this value (y=%1 mm)</source>
         <extracomment>Warning message: %1 = position in millimeters</extracomment>
         <translation>Az inverz kinematikát nem sikerült megoldani ezzel az értékkel (y=%1 mm)</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/stationviewer.cpp" line="702"/>
+        <location filename="../../../backend/src/stationviewer.cpp" line="701"/>
         <source>Inverse kinematics could not be solved with this value (rz1=%1°)</source>
         <extracomment>Warning message: %1 = rotation in degrees</extracomment>
         <translation>Az inverz kinematika nem oldható meg ezzel az értékkel (rz1=%1°)</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/stationviewer.cpp" line="722"/>
+        <location filename="../../../backend/src/stationviewer.cpp" line="721"/>
         <source>Inverse kinematics could not be solved with this value (ry=%1°)</source>
         <extracomment>Warning message: %1 = rotation in degrees</extracomment>
         <translation>Az inverz kinematikát nem sikerült megoldani ezzel az értékkel (ry=%1°)</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/stationviewer.cpp" line="745"/>
+        <location filename="../../../backend/src/stationviewer.cpp" line="744"/>
         <source>Inverse kinematics could not be solved with this value (rz2=%1°)</source>
         <extracomment>Warning message: %1 = rotation in degrees</extracomment>
         <translation>Az inverz kinematikát nem sikerült megoldani ezzel az értékkel (rz2=%1°)</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/stationviewer.cpp" line="1122"/>
+        <location filename="../../../backend/src/stationviewer.cpp" line="1121"/>
         <source>Animation aborted
 Target at 0 is unreachable</source>
         <extracomment>Warning message</extracomment>
@@ -10729,7 +10729,7 @@ Target at 0 is unreachable</source>
 A 0. cél elérhetetlen</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/stationviewer.cpp" line="1277"/>
+        <location filename="../../../backend/src/stationviewer.cpp" line="1276"/>
         <source>Animation aborted
 Target at index %1 has zero velocity</source>
         <extracomment>Warning message. %1 = index of failed target</extracomment>
@@ -10737,7 +10737,7 @@ Target at index %1 has zero velocity</source>
 A(z) %1 indexű cél sebessége nulla</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/stationviewer.cpp" line="1408"/>
+        <location filename="../../../backend/src/stationviewer.cpp" line="1407"/>
         <source>Animation aborted
 Target at index %1 is not solved</source>
         <extracomment>Warning message: %1 = index of target that failed</extracomment>
@@ -10745,7 +10745,7 @@ Target at index %1 is not solved</source>
 A(z) %1 indexű cél nincs megoldva</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/stationviewer.cpp" line="1613"/>
+        <location filename="../../../backend/src/stationviewer.cpp" line="1621"/>
         <source>Animation aborted
 Target is unreachable with the current configuration</source>
         <extracomment>Warning message</extracomment>
