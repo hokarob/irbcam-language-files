@@ -8094,223 +8094,223 @@ Contextual postfix to project name in list of recent projects. Appended to names
 <context>
     <name>ProjectManager</name>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="169"/>
+        <location filename="../../Popups/ProjectManager.qml" line="170"/>
         <source>Project contains unsaved changes</source>
         <extracomment>Popup title</extracomment>
         <translation>A projekt nem mentett módosításokat tartalmaz.</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="173"/>
+        <location filename="../../Popups/ProjectManager.qml" line="174"/>
         <source>Overwrite %1</source>
         <extracomment>Popup title. %1 = project name</extracomment>
         <translation>Felülírás %1</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="176"/>
+        <location filename="../../Popups/ProjectManager.qml" line="177"/>
         <source>Delete %1</source>
         <extracomment>Popup title. %1 = project name</extracomment>
         <translation>Törlés %1</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="188"/>
+        <location filename="../../Popups/ProjectManager.qml" line="189"/>
         <source>Opening a new project will discard all unsaved changes&lt;br&gt;&lt;br&gt;Do you want to continue?</source>
         <extracomment>Popup text</extracomment>
         <translation>Egy új projekt megnyitása elveti az összes nem mentett változást&lt;br&gt;&lt;br&gt;Folytatja?</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="191"/>
+        <location filename="../../Popups/ProjectManager.qml" line="192"/>
         <source>Opening a new project will discard all unsaved changes in project %1&lt;br&gt;&lt;br&gt;Do you want to continue?</source>
         <extracomment>Popup text. %1 = project name</extracomment>
         <translation>Egy új projekt megnyitása elveti a(z) %1 projekt összes nem mentett módosítását.&lt;br&gt;&lt;br&gt;Folytatja?</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="194"/>
+        <location filename="../../Popups/ProjectManager.qml" line="195"/>
         <source>This action will permanently delete project %1 from the cloud</source>
         <extracomment>Popup text. %1 = project name</extracomment>
         <translation>Ez a művelet véglegesen törli a(z) %1 projektet a felhőből</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="198"/>
+        <location filename="../../Popups/ProjectManager.qml" line="199"/>
         <source>Are you sure you want to overwrite project %1?&lt;br&gt;&lt;br&gt;This project was previously saved with version %2&lt;br&gt;&lt;br&gt;If you overwrite it then it may not be possible to open it again with IRBCAM %2&lt;br&gt;&lt;br&gt;If you want to keep a copy then you can save the project with a new name</source>
         <extracomment>Popup text. %1 = project name, %2 version number</extracomment>
         <translation>Biztosan felül szeretné írni a(z) %1 projektet?&lt;br&gt;&lt;br&gt;Ezt a projektet korábban a %2 verzióval mentették.&lt;br&gt;&lt;br&gt;Ha felülírja, akkor előfordulhat, hogy nem lehet újra megnyitni az IRBCAM %2 segítségével.&lt;br&gt;&lt;br&gt;Ha szeretne egy másolatot megtartani, akkor mentse a projektet új névvel</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="203"/>
+        <location filename="../../Popups/ProjectManager.qml" line="204"/>
         <source>Are you sure you want to overwrite project %1?</source>
         <extracomment>Popup text. %1 = project name</extracomment>
         <translation>Biztos benne, hogy felülírja a(z) %1 projektet?</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="245"/>
+        <location filename="../../Popups/ProjectManager.qml" line="246"/>
         <source>Save Project</source>
         <extracomment>Title</extracomment>
         <translation>Projekt mentése</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="248"/>
+        <location filename="../../Popups/ProjectManager.qml" line="249"/>
         <source>Open Project</source>
         <extracomment>Title</extracomment>
         <translation>Projekt megnyitása</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="251"/>
+        <location filename="../../Popups/ProjectManager.qml" line="252"/>
         <source>Share Project</source>
         <extracomment>Title</extracomment>
         <translation>Projekt megosztása</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="305"/>
+        <location filename="../../Popups/ProjectManager.qml" line="306"/>
         <source>Uninitialized</source>
         <extracomment>Network status: Connection is not initialised</extracomment>
         <translation>Nem inicializált</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="308"/>
+        <location filename="../../Popups/ProjectManager.qml" line="309"/>
         <source>Idle</source>
         <extracomment>Network status: Network is ready for a new connection</extracomment>
         <translation>Tétlen</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="311"/>
+        <location filename="../../Popups/ProjectManager.qml" line="312"/>
         <source>Fetching description</source>
         <extracomment>Network status: Fetching info from server</extracomment>
         <translation>Leírás lekérése</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="314"/>
+        <location filename="../../Popups/ProjectManager.qml" line="315"/>
         <source>Downloading</source>
         <extracomment>Network status: Downloading</extracomment>
         <translation>Letöltés</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="317"/>
+        <location filename="../../Popups/ProjectManager.qml" line="318"/>
         <source>Unpacking</source>
         <extracomment>Network status: Unpacking downloaded content</extracomment>
         <translation>Kicsomagolás</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="320"/>
+        <location filename="../../Popups/ProjectManager.qml" line="321"/>
         <source>Loading</source>
         <extracomment>Network status: Loading downloaded content</extracomment>
         <translation>Betöltés</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="323"/>
+        <location filename="../../Popups/ProjectManager.qml" line="324"/>
         <source>Deleting</source>
         <extracomment>Network status: Deleting data from server</extracomment>
         <translation>Törlés</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="326"/>
+        <location filename="../../Popups/ProjectManager.qml" line="327"/>
         <source>Uploading</source>
         <extracomment>Network status: Uploading data to server</extracomment>
         <translation>Feltöltés</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="329"/>
+        <location filename="../../Popups/ProjectManager.qml" line="330"/>
         <source>Fetching list</source>
         <extracomment>Network status: Fetching list data from server</extracomment>
         <translation>Lista lekérése</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="332"/>
+        <location filename="../../Popups/ProjectManager.qml" line="333"/>
         <source>Decoding</source>
         <extracomment>Network status: Decoding downloaded content</extracomment>
         <translation>Dekódolás</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="335"/>
+        <location filename="../../Popups/ProjectManager.qml" line="336"/>
         <source>Verifying</source>
         <extracomment>Network status: Verifying downloaded content</extracomment>
         <translation>Ellenőrzés</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="338"/>
+        <location filename="../../Popups/ProjectManager.qml" line="339"/>
         <source>Loading assets</source>
         <extracomment>Network status: Downloading/loading additional assets</extracomment>
         <translation>Eszközök betöltése</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="341"/>
+        <location filename="../../Popups/ProjectManager.qml" line="342"/>
         <source>Processing</source>
         <extracomment>Network status: Server is processing uploaded content</extracomment>
         <translation>Feldolgozás</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="347"/>
+        <location filename="../../Popups/ProjectManager.qml" line="348"/>
         <source>Unknown</source>
         <extracomment>Network status: Unknown state</extracomment>
         <translation>Ismeretlen</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="582"/>
+        <location filename="../../Popups/ProjectManager.qml" line="592"/>
         <source>Save name</source>
         <extracomment>Placeholder text for an empty textfield: Name of project to save</extracomment>
         <translation>Név mentése</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="586"/>
+        <location filename="../../Popups/ProjectManager.qml" line="596"/>
         <source>Search</source>
         <extracomment>Placeholder text for an empty textfield: Name of project to search for</extracomment>
         <translation>Keresés</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="727"/>
+        <location filename="../../Popups/ProjectManager.qml" line="737"/>
         <source>Overwrite</source>
         <extracomment>Button text: Overwrite project</extracomment>
         <translation>Felülírás</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="729"/>
+        <location filename="../../Popups/ProjectManager.qml" line="739"/>
         <source>Save</source>
         <extracomment>Button text: Save project</extracomment>
         <translation>Mentés</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="732"/>
+        <location filename="../../Popups/ProjectManager.qml" line="742"/>
         <source>Open</source>
         <extracomment>Button text: Open project</extracomment>
         <translation>Megnyitás</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="735"/>
+        <location filename="../../Popups/ProjectManager.qml" line="745"/>
         <source>Share</source>
         <extracomment>Button text: Share project</extracomment>
         <translation>Megosztás</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="766"/>
+        <location filename="../../Popups/ProjectManager.qml" line="776"/>
         <source>You do not have write access to this project</source>
         <extracomment>Tool-tip: Explaining why the save button is disabled</extracomment>
         <translation>Önnek nincs írási hozzáférése ehhez a projekthez</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="771"/>
+        <location filename="../../Popups/ProjectManager.qml" line="781"/>
         <source>You have reached the maximum number of saved projects. A project must be deleted before a new one can be created</source>
         <extracomment>Tool-tip: Explaining why the save button is disabled</extracomment>
         <translation>Elérte a mentett projektek maximális számát. Új projekt létrehozásához előbb töröljön egyet</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="775"/>
+        <location filename="../../Popups/ProjectManager.qml" line="785"/>
         <source>The save name is invalid</source>
         <extracomment>Tool-tip: Explaining why the save button is disabled</extracomment>
         <translation>A mentés neve érvénytelen</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="778"/>
+        <location filename="../../Popups/ProjectManager.qml" line="788"/>
         <source>Select a project to open</source>
         <extracomment>Tool-tip: Explaining why the open button is disabled</extracomment>
         <translation>Válassza ki a megnyitandó projektet</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="781"/>
+        <location filename="../../Popups/ProjectManager.qml" line="791"/>
         <source>Select a project to share</source>
         <extracomment>Tool-tip: Explaining why the share button is disabled</extracomment>
         <translation>Válasszon egy projektet a megosztáshoz</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="801"/>
+        <location filename="../../Popups/ProjectManager.qml" line="811"/>
         <source>A network error was encountered while getting project info
 
 Please make sure you are connected to the internet and try again</source>
@@ -8320,7 +8320,7 @@ Please make sure you are connected to the internet and try again</source>
 Kérjük, ellenőrizze az internetkapcsolatot, és próbálja újra</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="803"/>
+        <location filename="../../Popups/ProjectManager.qml" line="813"/>
         <source>No saved projects</source>
         <extracomment>Placeholder text for an empty list</extracomment>
         <translation>Nincsenek mentett projektek</translation>

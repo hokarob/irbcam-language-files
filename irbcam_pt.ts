@@ -7974,223 +7974,223 @@ Contextual postfix to project name in list of recent projects. Appended to names
 <context>
     <name>ProjectManager</name>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="169"/>
+        <location filename="../../Popups/ProjectManager.qml" line="170"/>
         <source>Project contains unsaved changes</source>
         <extracomment>Popup title</extracomment>
         <translation>Projeto contém alterações não salvas</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="173"/>
+        <location filename="../../Popups/ProjectManager.qml" line="174"/>
         <source>Overwrite %1</source>
         <extracomment>Popup title. %1 = project name</extracomment>
         <translation>Sobrescrever %1</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="176"/>
+        <location filename="../../Popups/ProjectManager.qml" line="177"/>
         <source>Delete %1</source>
         <extracomment>Popup title. %1 = project name</extracomment>
         <translation>Excluir %1</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="188"/>
+        <location filename="../../Popups/ProjectManager.qml" line="189"/>
         <source>Opening a new project will discard all unsaved changes&lt;br&gt;&lt;br&gt;Do you want to continue?</source>
         <extracomment>Popup text</extracomment>
         <translation>Abrir um novo projeto irá descartar todas as alterações não salvas&lt;br&gt;&lt;br&gt;Você deseja continuar?</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="191"/>
+        <location filename="../../Popups/ProjectManager.qml" line="192"/>
         <source>Opening a new project will discard all unsaved changes in project %1&lt;br&gt;&lt;br&gt;Do you want to continue?</source>
         <extracomment>Popup text. %1 = project name</extracomment>
         <translation>Abrir um novo projeto descartará todas as alterações não salvas no projeto %1&lt;br&gt;&lt;br&gt;Deseja continuar?</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="194"/>
+        <location filename="../../Popups/ProjectManager.qml" line="195"/>
         <source>This action will permanently delete project %1 from the cloud</source>
         <extracomment>Popup text. %1 = project name</extracomment>
         <translation>Esta ação excluirá permanentemente o projeto %1 da nuvem</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="198"/>
+        <location filename="../../Popups/ProjectManager.qml" line="199"/>
         <source>Are you sure you want to overwrite project %1?&lt;br&gt;&lt;br&gt;This project was previously saved with version %2&lt;br&gt;&lt;br&gt;If you overwrite it then it may not be possible to open it again with IRBCAM %2&lt;br&gt;&lt;br&gt;If you want to keep a copy then you can save the project with a new name</source>
         <extracomment>Popup text. %1 = project name, %2 version number</extracomment>
         <translation>Tem certeza de que deseja sobrescrever o projeto %1?&lt;br&gt;&lt;br&gt;Este projeto foi salvo anteriormente com a versão %2&lt;br&gt;&lt;br&gt;Se você sobrescrevê-lo, pode não ser possível abri-lo novamente com o IRBCAM %2&lt;br&gt;&lt;br&gt;Se quiser manter uma cópia, você pode salvar o projeto com um novo nome</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="203"/>
+        <location filename="../../Popups/ProjectManager.qml" line="204"/>
         <source>Are you sure you want to overwrite project %1?</source>
         <extracomment>Popup text. %1 = project name</extracomment>
         <translation>Tem certeza de que deseja sobrescrever o projeto %1?</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="245"/>
+        <location filename="../../Popups/ProjectManager.qml" line="246"/>
         <source>Save Project</source>
         <extracomment>Title</extracomment>
         <translation>Salvar Projeto</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="248"/>
+        <location filename="../../Popups/ProjectManager.qml" line="249"/>
         <source>Open Project</source>
         <extracomment>Title</extracomment>
         <translation>Abrir Projeto</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="251"/>
+        <location filename="../../Popups/ProjectManager.qml" line="252"/>
         <source>Share Project</source>
         <extracomment>Title</extracomment>
         <translation>Compartilhar Projeto</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="305"/>
+        <location filename="../../Popups/ProjectManager.qml" line="306"/>
         <source>Uninitialized</source>
         <extracomment>Network status: Connection is not initialised</extracomment>
         <translation>Não inicializado</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="308"/>
+        <location filename="../../Popups/ProjectManager.qml" line="309"/>
         <source>Idle</source>
         <extracomment>Network status: Network is ready for a new connection</extracomment>
         <translation>Ocioso</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="311"/>
+        <location filename="../../Popups/ProjectManager.qml" line="312"/>
         <source>Fetching description</source>
         <extracomment>Network status: Fetching info from server</extracomment>
         <translation>Buscando descrição</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="314"/>
+        <location filename="../../Popups/ProjectManager.qml" line="315"/>
         <source>Downloading</source>
         <extracomment>Network status: Downloading</extracomment>
         <translation>Baixando</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="317"/>
+        <location filename="../../Popups/ProjectManager.qml" line="318"/>
         <source>Unpacking</source>
         <extracomment>Network status: Unpacking downloaded content</extracomment>
         <translation>Desempacotando</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="320"/>
+        <location filename="../../Popups/ProjectManager.qml" line="321"/>
         <source>Loading</source>
         <extracomment>Network status: Loading downloaded content</extracomment>
         <translation>Carregando</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="323"/>
+        <location filename="../../Popups/ProjectManager.qml" line="324"/>
         <source>Deleting</source>
         <extracomment>Network status: Deleting data from server</extracomment>
         <translation>Excluindo</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="326"/>
+        <location filename="../../Popups/ProjectManager.qml" line="327"/>
         <source>Uploading</source>
         <extracomment>Network status: Uploading data to server</extracomment>
         <translation>Carregando</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="329"/>
+        <location filename="../../Popups/ProjectManager.qml" line="330"/>
         <source>Fetching list</source>
         <extracomment>Network status: Fetching list data from server</extracomment>
         <translation>Buscando lista</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="332"/>
+        <location filename="../../Popups/ProjectManager.qml" line="333"/>
         <source>Decoding</source>
         <extracomment>Network status: Decoding downloaded content</extracomment>
         <translation>Decodificação</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="335"/>
+        <location filename="../../Popups/ProjectManager.qml" line="336"/>
         <source>Verifying</source>
         <extracomment>Network status: Verifying downloaded content</extracomment>
         <translation>Verificando</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="338"/>
+        <location filename="../../Popups/ProjectManager.qml" line="339"/>
         <source>Loading assets</source>
         <extracomment>Network status: Downloading/loading additional assets</extracomment>
         <translation>Carregando ativos</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="341"/>
+        <location filename="../../Popups/ProjectManager.qml" line="342"/>
         <source>Processing</source>
         <extracomment>Network status: Server is processing uploaded content</extracomment>
         <translation>Processando</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="347"/>
+        <location filename="../../Popups/ProjectManager.qml" line="348"/>
         <source>Unknown</source>
         <extracomment>Network status: Unknown state</extracomment>
         <translation>Desconhecido</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="582"/>
+        <location filename="../../Popups/ProjectManager.qml" line="592"/>
         <source>Save name</source>
         <extracomment>Placeholder text for an empty textfield: Name of project to save</extracomment>
         <translation>Salvar nome</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="586"/>
+        <location filename="../../Popups/ProjectManager.qml" line="596"/>
         <source>Search</source>
         <extracomment>Placeholder text for an empty textfield: Name of project to search for</extracomment>
         <translation>Pesquisar</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="727"/>
+        <location filename="../../Popups/ProjectManager.qml" line="737"/>
         <source>Overwrite</source>
         <extracomment>Button text: Overwrite project</extracomment>
         <translation>Sobrescrever</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="729"/>
+        <location filename="../../Popups/ProjectManager.qml" line="739"/>
         <source>Save</source>
         <extracomment>Button text: Save project</extracomment>
         <translation>Salvar</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="732"/>
+        <location filename="../../Popups/ProjectManager.qml" line="742"/>
         <source>Open</source>
         <extracomment>Button text: Open project</extracomment>
         <translation>Abrir</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="735"/>
+        <location filename="../../Popups/ProjectManager.qml" line="745"/>
         <source>Share</source>
         <extracomment>Button text: Share project</extracomment>
         <translation>Compartilhar</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="766"/>
+        <location filename="../../Popups/ProjectManager.qml" line="776"/>
         <source>You do not have write access to this project</source>
         <extracomment>Tool-tip: Explaining why the save button is disabled</extracomment>
         <translation>Você não tem acesso de escrita a este projeto</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="771"/>
+        <location filename="../../Popups/ProjectManager.qml" line="781"/>
         <source>You have reached the maximum number of saved projects. A project must be deleted before a new one can be created</source>
         <extracomment>Tool-tip: Explaining why the save button is disabled</extracomment>
         <translation>Você atingiu o número máximo de projetos salvos. Um projeto deve ser excluído antes que um novo possa ser criado</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="775"/>
+        <location filename="../../Popups/ProjectManager.qml" line="785"/>
         <source>The save name is invalid</source>
         <extracomment>Tool-tip: Explaining why the save button is disabled</extracomment>
         <translation>O nome do save é inválido</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="778"/>
+        <location filename="../../Popups/ProjectManager.qml" line="788"/>
         <source>Select a project to open</source>
         <extracomment>Tool-tip: Explaining why the open button is disabled</extracomment>
         <translation>Selecionar um projeto para abrir</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="781"/>
+        <location filename="../../Popups/ProjectManager.qml" line="791"/>
         <source>Select a project to share</source>
         <extracomment>Tool-tip: Explaining why the share button is disabled</extracomment>
         <translation>Selecionar um projeto para compartilhar</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="801"/>
+        <location filename="../../Popups/ProjectManager.qml" line="811"/>
         <source>A network error was encountered while getting project info
 
 Please make sure you are connected to the internet and try again</source>
@@ -8200,7 +8200,7 @@ Please make sure you are connected to the internet and try again</source>
 Certifique-se de que está conectado à internet e tente novamente</translation>
     </message>
     <message>
-        <location filename="../../Popups/ProjectManager.qml" line="803"/>
+        <location filename="../../Popups/ProjectManager.qml" line="813"/>
         <source>No saved projects</source>
         <extracomment>Placeholder text for an empty list</extracomment>
         <translation>Nenhum projeto salvo</translation>
