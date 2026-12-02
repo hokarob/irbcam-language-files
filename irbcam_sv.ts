@@ -8591,55 +8591,55 @@ Dra och släpp en fil var som helst i det här fönstret för att öppna importd
 <context>
     <name>PathModel</name>
     <message>
-        <location filename="../../../backend/src/pathmodel.cpp" line="1802"/>
+        <location filename="../../../backend/src/pathmodel.cpp" line="1804"/>
         <source>Failed to import CSV file</source>
         <extracomment>Error message. Failed to import path from CSV file</extracomment>
         <translation>Det gick inte att importera CSV-fil</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/pathmodel.cpp" line="1808"/>
+        <location filename="../../../backend/src/pathmodel.cpp" line="1810"/>
         <source>Path imported from CSV</source>
         <extracomment>Status message</extracomment>
         <translation>Banan importerad från CSV</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/pathmodel.cpp" line="1825"/>
+        <location filename="../../../backend/src/pathmodel.cpp" line="1827"/>
         <source>Failed to parse JSON file</source>
         <extracomment>Error message</extracomment>
         <translation>Det gick inte att tolka JSON-fil</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/pathmodel.cpp" line="1850"/>
+        <location filename="../../../backend/src/pathmodel.cpp" line="1852"/>
         <source>Failed to load path</source>
         <extracomment>Error message</extracomment>
         <translation>Det gick inte att läsa in banan</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/pathmodel.cpp" line="1856"/>
+        <location filename="../../../backend/src/pathmodel.cpp" line="1858"/>
         <source>Path loaded</source>
         <extracomment>Status message</extracomment>
         <translation>Verktygsbana laddad</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/pathmodel.cpp" line="2424"/>
+        <location filename="../../../backend/src/pathmodel.cpp" line="2426"/>
         <source>Copied target</source>
         <extracomment>Notification message</extracomment>
         <translation>Kopierad punkt</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/pathmodel.cpp" line="2429"/>
+        <location filename="../../../backend/src/pathmodel.cpp" line="2431"/>
         <source>Copied %1 targets</source>
         <extracomment>Notification message: %1 = number of targets copied</extracomment>
         <translation>Kopierade %1 punkter</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/pathmodel.cpp" line="2470"/>
+        <location filename="../../../backend/src/pathmodel.cpp" line="2472"/>
         <source>Copied path</source>
         <extracomment>Notification message</extracomment>
         <translation>Kopierad bana</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/pathmodel.cpp" line="2475"/>
+        <location filename="../../../backend/src/pathmodel.cpp" line="2477"/>
         <source>Copied %1 paths</source>
         <extracomment>Notification message: %1 = number of paths copied</extracomment>
         <translation>Kopierade %1 banor</translation>
@@ -12554,13 +12554,19 @@ Droptown menu text, motion type for target</extracomment>
 <context>
     <name>TargetList</name>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="309"/>
-        <source>Add a new path</source>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="316"/>
+        <source>Add an empty path</source>
         <extracomment>Button: Add new path</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="318"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="339"/>
+        <source>Import a new path</source>
+        <extracomment>Button: Add new path</extracomment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="349"/>
         <source>The path list is empty
 
 Right click to see available options for populating the path
@@ -12578,139 +12584,139 @@ eller
 Dra och släpp en fil var som helst i det här fönstret för att öppna importdialogen för path</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="359"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="390"/>
         <source>Target list navigation</source>
         <extracomment>Info card title</extracomment>
         <translation type="unfinished">Navigering av mållista</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="362"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="393"/>
         <source>Hide navigation info</source>
         <extracomment>Info card tooltip when the card is expanded</extracomment>
         <translation type="unfinished">Dölj navigationsinfo</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="364"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="395"/>
         <source>Show navigation info</source>
         <extracomment>Info card tooltip when the card is collapsed</extracomment>
         <translation type="unfinished">Visa navigationsinfo</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="368"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="399"/>
         <source>Selection</source>
         <extracomment>Info card action</extracomment>
         <translation type="unfinished">Urval</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="371"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="402"/>
         <source>Left click</source>
         <extracomment>Info card operation: Selection</extracomment>
         <translation type="unfinished">Vänsterklick</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="373"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="404"/>
         <source>Up/down arrow keys</source>
         <extracomment>Info card operation: Selection</extracomment>
         <translation type="unfinished">Uppåt-/nedåtpiltangenterna</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="375"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="406"/>
         <source>Modifiers:</source>
         <extracomment>Info card operation: Selection sub category</extracomment>
         <translation type="unfinished">Modifierare:</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="379"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="410"/>
         <source>%1 - Select range</source>
         <extracomment>Info card detail: Modifiers - %1 = shift</extracomment>
         <translation type="unfinished">%1 - Välj intervall</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="381"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="412"/>
         <source>%1 - Select additional (mouse only)</source>
         <extracomment>Info card detail: Modifiers - %1 = ctrl</extracomment>
         <translation type="unfinished">%1 - Välj ytterligare (endast mus)</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="383"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="414"/>
         <source>%1 + %2 - Select additional range</source>
         <extracomment>Info card detail: Modifiers - %1 = shift, %2 = ctrl</extracomment>
         <translation type="unfinished">%1 + %2 - Välj ytterligare intervall</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="388"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="419"/>
         <source>Open context menu</source>
         <extracomment>Info card action</extracomment>
         <translation type="unfinished">Öppna snabbmeny</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="390"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="421"/>
         <source>Right click</source>
         <extracomment>Info card operation: Open context menu</extracomment>
         <translation type="unfinished">Högerklicka</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="392"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="423"/>
         <source>Content of the context menu will depend on what element is clicked</source>
         <extracomment>Info card detail: Right click</extracomment>
         <translation type="unfinished">Innehållet i snabbmenyn beror på vilket element som klickas på</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="396"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="427"/>
         <source>Expand/collapse</source>
         <extracomment>Info card action</extracomment>
         <translation type="unfinished">Utvidga/kollapsa</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="399"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="430"/>
         <source>Double click</source>
         <extracomment>Info card operation: Expand/collapse</extracomment>
         <translation type="unfinished">Dubbelklick</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="401"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="432"/>
         <source>Right arrow key (expand)</source>
         <extracomment>Info card operation: Expand/collapse</extracomment>
         <translation type="unfinished">Höger piltangent (expandera)</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="403"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="434"/>
         <source>Left arrow key (collapse)</source>
         <extracomment>Info card operation: Expand/collapse</extracomment>
         <translation type="unfinished">Vänster piltangent (fäll ihop)</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="408"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="439"/>
         <source>Copy selected</source>
         <extracomment>Info card action</extracomment>
         <translation type="unfinished">Kopiera markerat</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="413"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="444"/>
         <source>Paste copied</source>
         <extracomment>Info card action</extracomment>
         <translation type="unfinished">Klistra in kopierad</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="416"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="447"/>
         <source>Pastes after the selected element</source>
         <extracomment>Info card detail: Paste copied</extracomment>
         <translation type="unfinished">Klistrar in efter det valda elementet</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="420"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="451"/>
         <source>Delete selected</source>
         <extracomment>Info card action</extracomment>
         <translation type="unfinished">Ta bort valda</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="425"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="456"/>
         <source>Undo last action</source>
         <extracomment>Info card action</extracomment>
         <translation type="unfinished">Ångra senaste åtgärd</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="430"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="461"/>
         <source>Redo last action</source>
         <extracomment>Info card action</extracomment>
         <translation type="unfinished">Gör om senaste åtgärd</translation>
@@ -14032,19 +14038,24 @@ Tool tip</extracomment>
         <translation>Verktyg %1</translation>
     </message>
     <message>
-        <location filename="../../Popups/Assets/ToolsInfo.qml" line="47"/>
         <source>Click %1here%2 to use this tool in all targets</source>
         <extracomment>Label: Refers to Tool number undefined</extracomment>
-        <translation>Klicka %1här%2 för att använda detta verktyg i alla mål</translation>
+        <translation type="vanished">Klicka %1här%2 för att använda detta verktyg i alla mål</translation>
     </message>
     <message>
-        <location filename="../../Popups/Assets/ToolsInfo.qml" line="66"/>
+        <location filename="../../Popups/Assets/ToolsInfo.qml" line="46"/>
+        <source>Click %1here%2 to use Tool %3 in all targets</source>
+        <extracomment>Label: Refers to Tool number undefined</extracomment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../Popups/Assets/ToolsInfo.qml" line="65"/>
         <source>Overwrite Tool Number</source>
         <extracomment>Popup title: %1 = tool number</extracomment>
         <translation>Skriv över verktygsnummer</translation>
     </message>
     <message>
-        <location filename="../../Popups/Assets/ToolsInfo.qml" line="68"/>
+        <location filename="../../Popups/Assets/ToolsInfo.qml" line="67"/>
         <source>Are you sure you want to overwrite tool number of all targets to %1?</source>
         <extracomment>Popup content text: %1 = name of geometry</extracomment>
         <translation>Är du säker på att du vill skriva över verktygsnumret för alla mål till %1?</translation>

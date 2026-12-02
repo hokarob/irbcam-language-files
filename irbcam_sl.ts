@@ -6977,55 +6977,55 @@ Right click to see available options for populating the path</source>
 <context>
     <name>PathModel</name>
     <message>
-        <location filename="../../../backend/src/pathmodel.cpp" line="1802"/>
+        <location filename="../../../backend/src/pathmodel.cpp" line="1804"/>
         <source>Failed to import CSV file</source>
         <extracomment>Error message. Failed to import path from CSV file</extracomment>
         <translation>Datoteke CSV ni bilo mogoče uvoziti</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/pathmodel.cpp" line="1808"/>
+        <location filename="../../../backend/src/pathmodel.cpp" line="1810"/>
         <source>Path imported from CSV</source>
         <extracomment>Status message</extracomment>
         <translation>Pot, uvožena iz CSV</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/pathmodel.cpp" line="1825"/>
+        <location filename="../../../backend/src/pathmodel.cpp" line="1827"/>
         <source>Failed to parse JSON file</source>
         <extracomment>Error message</extracomment>
         <translation>Ni uspelo razčleniti datoteke JSON</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/pathmodel.cpp" line="1850"/>
+        <location filename="../../../backend/src/pathmodel.cpp" line="1852"/>
         <source>Failed to load path</source>
         <extracomment>Error message</extracomment>
         <translation>Nalaganje poti ni uspelo</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/pathmodel.cpp" line="1856"/>
+        <location filename="../../../backend/src/pathmodel.cpp" line="1858"/>
         <source>Path loaded</source>
         <extracomment>Status message</extracomment>
         <translation>Pot je naložena</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/pathmodel.cpp" line="2424"/>
+        <location filename="../../../backend/src/pathmodel.cpp" line="2426"/>
         <source>Copied target</source>
         <extracomment>Notification message</extracomment>
         <translation>Kopiran cilj</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/pathmodel.cpp" line="2429"/>
+        <location filename="../../../backend/src/pathmodel.cpp" line="2431"/>
         <source>Copied %1 targets</source>
         <extracomment>Notification message: %1 = number of targets copied</extracomment>
         <translation>Kopirano %1 ciljev</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/pathmodel.cpp" line="2470"/>
+        <location filename="../../../backend/src/pathmodel.cpp" line="2472"/>
         <source>Copied path</source>
         <extracomment>Notification message</extracomment>
         <translation>Kopirana pot</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/pathmodel.cpp" line="2475"/>
+        <location filename="../../../backend/src/pathmodel.cpp" line="2477"/>
         <source>Copied %1 paths</source>
         <extracomment>Notification message: %1 = number of paths copied</extracomment>
         <translation>Kopirano %1 poti</translation>
@@ -10381,13 +10381,19 @@ Droptown menu text, motion type for target</extracomment>
 <context>
     <name>TargetList</name>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="309"/>
-        <source>Add a new path</source>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="316"/>
+        <source>Add an empty path</source>
         <extracomment>Button: Add new path</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="318"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="339"/>
+        <source>Import a new path</source>
+        <extracomment>Button: Add new path</extracomment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="349"/>
         <source>The path list is empty
 
 Right click to see available options for populating the path
@@ -10399,139 +10405,139 @@ Drag and drop a file anywhere in this window to open the import path dialog</sou
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="359"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="390"/>
         <source>Target list navigation</source>
         <extracomment>Info card title</extracomment>
         <translation type="unfinished">Navigacija ciljnega seznama</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="362"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="393"/>
         <source>Hide navigation info</source>
         <extracomment>Info card tooltip when the card is expanded</extracomment>
         <translation type="unfinished">Skrij navigacijske informacije</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="364"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="395"/>
         <source>Show navigation info</source>
         <extracomment>Info card tooltip when the card is collapsed</extracomment>
         <translation type="unfinished">Prikaži navigacijske informacije</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="368"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="399"/>
         <source>Selection</source>
         <extracomment>Info card action</extracomment>
         <translation type="unfinished">Izbor</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="371"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="402"/>
         <source>Left click</source>
         <extracomment>Info card operation: Selection</extracomment>
         <translation type="unfinished">Levi klik</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="373"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="404"/>
         <source>Up/down arrow keys</source>
         <extracomment>Info card operation: Selection</extracomment>
         <translation type="unfinished">Puščične tipke gor/dol</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="375"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="406"/>
         <source>Modifiers:</source>
         <extracomment>Info card operation: Selection sub category</extracomment>
         <translation type="unfinished">Modifikatorji:</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="379"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="410"/>
         <source>%1 - Select range</source>
         <extracomment>Info card detail: Modifiers - %1 = shift</extracomment>
         <translation type="unfinished">%1 - Izberi obseg</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="381"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="412"/>
         <source>%1 - Select additional (mouse only)</source>
         <extracomment>Info card detail: Modifiers - %1 = ctrl</extracomment>
         <translation type="unfinished">%1 - Izberi dodatne (samo miška)</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="383"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="414"/>
         <source>%1 + %2 - Select additional range</source>
         <extracomment>Info card detail: Modifiers - %1 = shift, %2 = ctrl</extracomment>
         <translation type="unfinished">%1 + %2 - Izberi dodatno območje</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="388"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="419"/>
         <source>Open context menu</source>
         <extracomment>Info card action</extracomment>
         <translation type="unfinished">Odpri kontekstni meni</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="390"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="421"/>
         <source>Right click</source>
         <extracomment>Info card operation: Open context menu</extracomment>
         <translation type="unfinished">Desni klik</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="392"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="423"/>
         <source>Content of the context menu will depend on what element is clicked</source>
         <extracomment>Info card detail: Right click</extracomment>
         <translation type="unfinished">Vsebina kontekstnega menija bo odvisna od tega, kateri element je kliknjen</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="396"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="427"/>
         <source>Expand/collapse</source>
         <extracomment>Info card action</extracomment>
         <translation type="unfinished">Razširi/Zloži</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="399"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="430"/>
         <source>Double click</source>
         <extracomment>Info card operation: Expand/collapse</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="401"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="432"/>
         <source>Right arrow key (expand)</source>
         <extracomment>Info card operation: Expand/collapse</extracomment>
         <translation type="unfinished">Desna puščična tipka (razširi)</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="403"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="434"/>
         <source>Left arrow key (collapse)</source>
         <extracomment>Info card operation: Expand/collapse</extracomment>
         <translation type="unfinished">Leva puščična tipka (strni)</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="408"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="439"/>
         <source>Copy selected</source>
         <extracomment>Info card action</extracomment>
         <translation type="unfinished">Kopiraj izbrano</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="413"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="444"/>
         <source>Paste copied</source>
         <extracomment>Info card action</extracomment>
         <translation type="unfinished">Prilepi kopirano</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="416"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="447"/>
         <source>Pastes after the selected element</source>
         <extracomment>Info card detail: Paste copied</extracomment>
         <translation type="unfinished">Prilepi za izbranim elementom</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="420"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="451"/>
         <source>Delete selected</source>
         <extracomment>Info card action</extracomment>
         <translation type="unfinished">Izbriši izbrane</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="425"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="456"/>
         <source>Undo last action</source>
         <extracomment>Info card action</extracomment>
         <translation type="unfinished">Razveljavi zadnje dejanje</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/TargetList.qml" line="430"/>
+        <location filename="../../Sidebar/Assets/TargetList.qml" line="461"/>
         <source>Redo last action</source>
         <extracomment>Info card action</extracomment>
         <translation type="unfinished">Ponovi zadnje dejanje</translation>
@@ -11793,19 +11799,24 @@ Tool tip</extracomment>
         <translation>Orodje %1</translation>
     </message>
     <message>
-        <location filename="../../Popups/Assets/ToolsInfo.qml" line="47"/>
         <source>Click %1here%2 to use this tool in all targets</source>
         <extracomment>Label: Refers to Tool number undefined</extracomment>
-        <translation>Kliknite %1tukaj%2 za uporabo tega orodja v vseh ciljih</translation>
+        <translation type="vanished">Kliknite %1tukaj%2 za uporabo tega orodja v vseh ciljih</translation>
     </message>
     <message>
-        <location filename="../../Popups/Assets/ToolsInfo.qml" line="66"/>
+        <location filename="../../Popups/Assets/ToolsInfo.qml" line="46"/>
+        <source>Click %1here%2 to use Tool %3 in all targets</source>
+        <extracomment>Label: Refers to Tool number undefined</extracomment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../Popups/Assets/ToolsInfo.qml" line="65"/>
         <source>Overwrite Tool Number</source>
         <extracomment>Popup title: %1 = tool number</extracomment>
         <translation>Prepiši številko orodja</translation>
     </message>
     <message>
-        <location filename="../../Popups/Assets/ToolsInfo.qml" line="68"/>
+        <location filename="../../Popups/Assets/ToolsInfo.qml" line="67"/>
         <source>Are you sure you want to overwrite tool number of all targets to %1?</source>
         <extracomment>Popup content text: %1 = name of geometry</extracomment>
         <translation>Ali ste prepričani, da želite prepisati številko orodja vseh ciljev na %1?</translation>
