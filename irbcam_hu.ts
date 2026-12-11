@@ -941,6 +941,21 @@ Kérjük, jelentkezzen be a lista megtekintéséhez</translation>
     </message>
 </context>
 <context>
+    <name>ClipboardHelper</name>
+    <message>
+        <location filename="../../../backend/utilities/src/clipboardhelper.cpp" line="22"/>
+        <source>&apos;%1&apos; copied to clipboard</source>
+        <extracomment>Notification when something is copied to clipboard. %1 = the string that was copied</extracomment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../../backend/utilities/src/clipboardhelper.cpp" line="27"/>
+        <source>Copied to clipboard</source>
+        <extracomment>Notification when something is copied to clipboard</extracomment>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>CloudMenu</name>
     <message>
         <location filename="../../Controls/CloudMenu.qml" line="18"/>
@@ -3561,7 +3576,7 @@ Placeholder text in text imput: regex</extracomment>
 <context>
     <name>IrbcamApi</name>
     <message>
-        <location filename="../../../backend/api/src/irbcamapi.cpp" line="73"/>
+        <location filename="../../../backend/api/src/irbcamapi.cpp" line="120"/>
         <source>EULA not found</source>
         <extracomment>Shown instead of EULA if it fails to load</extracomment>
         <translation>EULA nem található</translation>
