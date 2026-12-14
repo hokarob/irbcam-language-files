@@ -950,13 +950,13 @@ Please sign in to see the list</source>
 <context>
     <name>ClipboardHelper</name>
     <message>
-        <location filename="../../../backend/utilities/src/clipboardhelper.cpp" line="22"/>
+        <location filename="../../../backend/utilities/src/clipboardhelper.cpp" line="95"/>
         <source>&apos;%1&apos; copied to clipboard</source>
         <extracomment>Notification when something is copied to clipboard. %1 = the string that was copied</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../../backend/utilities/src/clipboardhelper.cpp" line="27"/>
+        <location filename="../../../backend/utilities/src/clipboardhelper.cpp" line="100"/>
         <source>Copied to clipboard</source>
         <extracomment>Notification when something is copied to clipboard</extracomment>
         <translation type="unfinished"></translation>
@@ -3561,49 +3561,49 @@ Placeholder text in text imput: regex</extracomment>
         <translation type="obsolete">Ok</translation>
     </message>
     <message>
-        <location filename="../../Irbcam.qml" line="113"/>
+        <location filename="../../Irbcam.qml" line="129"/>
         <source>Untitled</source>
         <extracomment>Header. Placeholder if the project has no name (it is not saved yet)</extracomment>
         <translation>Be pavadinimo</translation>
     </message>
     <message>
-        <location filename="../../Irbcam.qml" line="117"/>
+        <location filename="../../Irbcam.qml" line="133"/>
         <source>%1 (Read only)</source>
         <extracomment>Header: %1 = project name, &apos;read only&apos; refers to that the user does not have write permission for this project</extracomment>
         <translation>%1 (Tik skaitymui)</translation>
     </message>
     <message>
-        <location filename="../../Irbcam.qml" line="124"/>
+        <location filename="../../Irbcam.qml" line="140"/>
         <source>No project loaded</source>
         <extracomment>Tool tip text</extracomment>
         <translation>Nėra įkelto projekto</translation>
     </message>
     <message>
-        <location filename="../../Irbcam.qml" line="126"/>
+        <location filename="../../Irbcam.qml" line="142"/>
         <source>Currenly loded project</source>
         <extracomment>Tool tip text</extracomment>
         <translation>Šiuo metu įkeltas projektas</translation>
     </message>
     <message>
-        <location filename="../../Irbcam.qml" line="128"/>
+        <location filename="../../Irbcam.qml" line="144"/>
         <source>Contains unsaved changes</source>
         <extracomment>Tool tip text</extracomment>
         <translation>Yra neišsaugotų pakeitimų</translation>
     </message>
     <message>
-        <location filename="../../Irbcam.qml" line="161"/>
+        <location filename="../../Irbcam.qml" line="177"/>
         <source>Clear all</source>
         <extracomment>Button. Clear (acknowledge) all acknowledgeable messages</extracomment>
         <translation>Išvalyti viską</translation>
     </message>
     <message>
-        <location filename="../../Irbcam.qml" line="387"/>
+        <location filename="../../Irbcam.qml" line="403"/>
         <source>Overwrite %1</source>
         <extracomment>Popup title. %1 = project name</extracomment>
         <translation>Perrašyti %1</translation>
     </message>
     <message>
-        <location filename="../../Irbcam.qml" line="389"/>
+        <location filename="../../Irbcam.qml" line="405"/>
         <source>Are you sure you want to overwrite project %1?&lt;br&gt;&lt;br&gt;This project was previously saved with version %2&lt;br&gt;&lt;br&gt;If you overwrite it then it may not be possible to open it again with IRBCAM %2&lt;br&gt;&lt;br&gt;If you want to keep a copy then you can save the project with a new name</source>
         <extracomment>Popup text. %1 = project name, %2 version number</extracomment>
         <translation>Ar tikrai norite perrašyti projektą %1?&lt;br&gt;&lt;br&gt;Šis projektas buvo anksčiau išsaugotas su versija %2&lt;br&gt;&lt;br&gt;Jei jį perrašysite, tada gali būti neįmanoma jį vėl atidaryti su IRBCAM %2&lt;br&gt;&lt;br&gt;Jei norite išsaugoti kopiją, tada galite išsaugoti projektą su nauju pavadinimu</translation>
@@ -5396,7 +5396,7 @@ Tooltip for to-target field</extracomment>
 <context>
     <name>Menus</name>
     <message>
-        <location filename="../../Menus.qml" line="123"/>
+        <location filename="../../Menus.qml" line="125"/>
         <source>&amp;File</source>
         <extracomment>Menu title</extracomment>
         <translation>&amp;Failas</translation>
@@ -5459,7 +5459,7 @@ Tooltip for to-target field</extracomment>
         <translation type="obsolete">Užbaigti (CTRL+Q)</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="216"/>
+        <location filename="../../Menus.qml" line="218"/>
         <source>&amp;Edit</source>
         <extracomment>Menu title</extracomment>
         <translation>&amp;Redaguoti</translation>
@@ -5475,13 +5475,13 @@ Tooltip for to-target field</extracomment>
         <translation type="vanished">&amp;Objekto rėmas</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="240"/>
+        <location filename="../../Menus.qml" line="242"/>
         <source>&amp;Robot</source>
         <extracomment>Menu item</extracomment>
         <translation>&amp;Robotas</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="257"/>
+        <location filename="../../Menus.qml" line="259"/>
         <source>&amp;Linear Track</source>
         <extracomment>Menu item</extracomment>
         <translation>&amp;Tiesinė bėgelė</translation>
@@ -5492,19 +5492,19 @@ Tooltip for to-target field</extracomment>
         <translation type="vanished">&amp;Papildomi objektai</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="282"/>
+        <location filename="../../Menus.qml" line="284"/>
         <source>Tar&amp;gets</source>
         <extracomment>Menu item</extracomment>
         <translation>Taikiniai</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="429"/>
+        <location filename="../../Menus.qml" line="431"/>
         <source>User Frame</source>
         <extracomment>Checkbox to control visibility of a coordinate system</extracomment>
         <translation>Naudotojo koordinačių sistema</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="437"/>
+        <location filename="../../Menus.qml" line="439"/>
         <source>Object Frame</source>
         <extracomment>Checkbox to control visibility of a coordinate system</extracomment>
         <translation>Objekto koordinačių sistema</translation>
@@ -5518,7 +5518,7 @@ Tooltip for to-target field</extracomment>
         <translation type="obsolete">Mechanizmas</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="445"/>
+        <location filename="../../Menus.qml" line="447"/>
         <source>Robot</source>
         <extracomment>Checkbox to control visibility of a coordinate system</extracomment>
         <translation>Robot</translation>
@@ -5532,7 +5532,7 @@ Tooltip for to-target field</extracomment>
         <translation type="obsolete">Pasirinkte robotą</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="485"/>
+        <location filename="../../Menus.qml" line="487"/>
         <source>Linear Track</source>
         <extracomment>Checkbox to control visibility of a coordinate system</extracomment>
         <translation>Tiesinė trajektorija</translation>
@@ -5574,13 +5574,13 @@ Tooltip for to-target field</extracomment>
         <translation type="obsolete">Pasirinkite pavara varomą stalą</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="461"/>
+        <location filename="../../Menus.qml" line="463"/>
         <source>Tool</source>
         <extracomment>Checkbox to control visibility of a coordinate system</extracomment>
         <translation>Įrankis</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="469"/>
+        <location filename="../../Menus.qml" line="471"/>
         <source>Tool Base</source>
         <extracomment>Checkbox to control visibility of a coordinate system</extracomment>
         <translation>Įrankio pagrindas</translation>
@@ -5670,7 +5670,7 @@ Tooltip for to-target field</extracomment>
         <translation type="vanished">R&amp;obotas</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="249"/>
+        <location filename="../../Menus.qml" line="251"/>
         <source>&amp;Tool</source>
         <extracomment>Menu item</extracomment>
         <translation>&amp;Įrankis</translation>
@@ -5684,7 +5684,7 @@ Tooltip for to-target field</extracomment>
         <translation type="obsolete">Optimizavimo priemonė</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="169"/>
+        <location filename="../../Menus.qml" line="171"/>
         <source>&amp;Import Path</source>
         <extracomment>Menu item</extracomment>
         <translation>&amp;Importuoti kelią</translation>
@@ -5702,7 +5702,7 @@ Tooltip for to-target field</extracomment>
         <translation type="obsolete">Maksimalus atstumas</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="126"/>
+        <location filename="../../Menus.qml" line="128"/>
         <source>&amp;New</source>
         <extracomment>Menu title</extracomment>
         <translation>&amp;Naujas</translation>
@@ -5716,19 +5716,19 @@ Tooltip for to-target field</extracomment>
         <translation type="obsolete">Orientacija</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="42"/>
+        <location filename="../../Menus.qml" line="44"/>
         <source>New Project Wizard</source>
         <extracomment>Title of a dialog box</extracomment>
         <translation>Naujo projekto vedlys</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="44"/>
+        <location filename="../../Menus.qml" line="46"/>
         <source>New Empty Project</source>
         <extracomment>Title of a dialog box</extracomment>
         <translation>Naujas Tuščias Projektas</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="46"/>
+        <location filename="../../Menus.qml" line="48"/>
         <source>This action will remove all unsaved changes in the current project
 
 Do you want to continue?</source>
@@ -5738,151 +5738,151 @@ Do you want to continue?</source>
 Ar norite tęsti?</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="131"/>
+        <location filename="../../Menus.qml" line="133"/>
         <source>&amp;Empty Project</source>
         <extracomment>Menu item</extracomment>
         <translation>&amp;Tuscias projektas</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="146"/>
+        <location filename="../../Menus.qml" line="148"/>
         <source>&amp;Open Project</source>
         <extracomment>Menu item</extracomment>
         <translation>Atidaryti projektą</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="154"/>
+        <location filename="../../Menus.qml" line="156"/>
         <source>&amp;Save Project</source>
         <extracomment>Menu item</extracomment>
         <translation>&amp;Išsaugoti projektą</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="163"/>
+        <location filename="../../Menus.qml" line="165"/>
         <source>Save Project &amp;As ...</source>
         <extracomment>Menu item</extracomment>
         <translation>Išsaugoti projektą &amp;kaip ...</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="139"/>
+        <location filename="../../Menus.qml" line="141"/>
         <source>&amp;Project Wizard</source>
         <extracomment>Menu item</extracomment>
         <translation>&amp;Projekto vedlys</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="76"/>
+        <location filename="../../Menus.qml" line="78"/>
         <source>This module contains unsaved changes</source>
         <extracomment>Tool tip text</extracomment>
         <translation>Šis modulis turi neišsaugotus pakeitimus</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="185"/>
+        <location filename="../../Menus.qml" line="187"/>
         <source>S&amp;ettings</source>
         <extracomment>Menu item</extracomment>
         <translation>Nustatymai</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="192"/>
+        <location filename="../../Menus.qml" line="194"/>
         <source>Project &amp;Info</source>
         <extracomment>Menu item</extracomment>
         <translation>Projektas ir informacija</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="221"/>
+        <location filename="../../Menus.qml" line="223"/>
         <source>&amp;Frames</source>
         <extracomment>Menu item</extracomment>
         <translation>&amp;Rėmai</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="265"/>
+        <location filename="../../Menus.qml" line="267"/>
         <source>Rotary Ta&amp;ble</source>
         <extracomment>Menu item</extracomment>
         <translation>Sukamasis stalas</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="273"/>
+        <location filename="../../Menus.qml" line="275"/>
         <source>&amp;Custom Geometries</source>
         <extracomment>Menu item</extracomment>
         <translation>&amp;Pasirinktinės geometrijos</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="300"/>
+        <location filename="../../Menus.qml" line="302"/>
         <source>&amp;Export Options</source>
         <extracomment>Menu item</extracomment>
         <translation>&amp;Eksportuoti parinktys</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="317"/>
+        <location filename="../../Menus.qml" line="319"/>
         <source>&amp;Analyze</source>
         <extracomment>Menu title</extracomment>
         <translation>&amp;Analizuoti</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="320"/>
+        <location filename="../../Menus.qml" line="322"/>
         <source>&amp;Optimizer</source>
         <extracomment>Menu item</extracomment>
         <translation>&amp;Optimizatorius</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="331"/>
+        <location filename="../../Menus.qml" line="333"/>
         <source>&amp;View</source>
         <extracomment>Menu title</extracomment>
         <translation>&amp;Vaizdas</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="334"/>
+        <location filename="../../Menus.qml" line="336"/>
         <source>Camera</source>
         <extracomment>Sub-menu View/Camera</extracomment>
         <translation>Kamera</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="339"/>
+        <location filename="../../Menus.qml" line="341"/>
         <source>Reset</source>
         <extracomment>Menu item: Reset camera to default location</extracomment>
         <translation>Atstatyti</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="343"/>
+        <location filename="../../Menus.qml" line="345"/>
         <source>Reset camera to default</source>
         <extracomment>Tooltip for &quot;Reset&quot;</extracomment>
         <translation>Atstatyti kamerą į numatytąją</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="347"/>
+        <location filename="../../Menus.qml" line="349"/>
         <source>Home</source>
         <extracomment>Menu item: Reset camera to last saved location</extracomment>
         <translation>Pradžia</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="350"/>
+        <location filename="../../Menus.qml" line="352"/>
         <source>Reset camera to last saved position</source>
         <extracomment>Tooltip for &quot;Home&quot;</extracomment>
         <translation>Atstatyti kamerą į paskutinę išsaugotą poziciją</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="387"/>
+        <location filename="../../Menus.qml" line="389"/>
         <source>Station</source>
         <extracomment>Menu item</extracomment>
         <translation>Stotis</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="399"/>
+        <location filename="../../Menus.qml" line="401"/>
         <source>2D Plot</source>
         <extracomment>Menu item</extracomment>
         <translation>2D grafikas</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="405"/>
+        <location filename="../../Menus.qml" line="407"/>
         <source>3D Plot</source>
         <extracomment>Menu item</extracomment>
         <translation>3D grafikas</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="421"/>
+        <location filename="../../Menus.qml" line="423"/>
         <source>Global</source>
         <extracomment>Checkbox to control visibility of a coordinate system</extracomment>
         <translation>Globalus</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="453"/>
+        <location filename="../../Menus.qml" line="455"/>
         <source>Robot Flange</source>
         <extracomment>Checkbox to control visibility of a coordinate system</extracomment>
         <translation>Roboto flanšas</translation>
@@ -5893,43 +5893,43 @@ Ar norite tęsti?</translation>
         <translation type="vanished">Stacionari įrankių bazė</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="509"/>
+        <location filename="../../Menus.qml" line="511"/>
         <source>Scene Focus Point</source>
         <extracomment>Checkbox to control visibility of a coordinate system</extracomment>
         <translation>Scenos fokusavimo taškas</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="477"/>
+        <location filename="../../Menus.qml" line="479"/>
         <source>Rotary Table</source>
         <extracomment>Checkbox to control visibility of a coordinate system</extracomment>
         <translation>Sukamasis stalas</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="493"/>
+        <location filename="../../Menus.qml" line="495"/>
         <source>Target</source>
         <extracomment>Checkbox to control visibility of a coordinate system</extracomment>
         <translation>Taikinys</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="501"/>
+        <location filename="../../Menus.qml" line="503"/>
         <source>Path</source>
         <extracomment>Checkbox to control visibility of a coordinate system</extracomment>
         <translation>Kelias</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="521"/>
+        <location filename="../../Menus.qml" line="523"/>
         <source>No plugins are enabled</source>
         <extracomment>Tool tip to explain why plugins are greyed out</extracomment>
         <translation>Nėra įjungtų įskiepių</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="549"/>
+        <location filename="../../Menus.qml" line="551"/>
         <source>This plugin does not have valid source content</source>
         <extracomment>Tool tip to explain why button is greyed out</extracomment>
         <translation>Šis įskiepis neturi galiojančio šaltinio turinio</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="608"/>
+        <location filename="../../Menus.qml" line="610"/>
         <source>Feedback</source>
         <extracomment>Menu item</extracomment>
         <translation>Grįžtamasis ryšys</translation>
@@ -5943,7 +5943,7 @@ Ar norite tęsti?</translation>
         <translation type="obsolete">Statmenos peržiūros</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="393"/>
+        <location filename="../../Menus.qml" line="395"/>
         <source>Combination View</source>
         <extracomment>Menu item</extracomment>
         <translation>Kombinuotas vaizdas</translation>
@@ -5965,7 +5965,7 @@ Ar norite tęsti?</translation>
         <translation type="obsolete">Animuoti atgal</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="528"/>
+        <location filename="../../Menus.qml" line="530"/>
         <source>&amp;Plugins</source>
         <extracomment>Menu title</extracomment>
         <translation>&amp;Papildiniai</translation>
@@ -5979,7 +5979,7 @@ Ar norite tęsti?</translation>
         <translation type="obsolete">Šis papildinys nepasiekiamas: </translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="591"/>
+        <location filename="../../Menus.qml" line="593"/>
         <source>Forum</source>
         <extracomment>Menu item</extracomment>
         <translation>Forumas</translation>
@@ -6005,7 +6005,7 @@ Ar norite tęsti?</translation>
         <translation type="obsolete">Papildinio nustatymai</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="578"/>
+        <location filename="../../Menus.qml" line="580"/>
         <source>&amp;Help</source>
         <extracomment>Menu title</extracomment>
         <translation>&amp;Pagalba</translation>
@@ -6015,7 +6015,7 @@ Ar norite tęsti?</translation>
         <translation type="obsolete">Erdvinis naršymas</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="416"/>
+        <location filename="../../Menus.qml" line="418"/>
         <source>Coordinate Systems</source>
         <extracomment>Menu title</extracomment>
         <translation>Koordinačių sistemos</translation>
@@ -6029,7 +6029,7 @@ Ar norite tęsti?</translation>
         <translation type="obsolete">Kalba / Vienetai</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="602"/>
+        <location filename="../../Menus.qml" line="604"/>
         <source>About IRBCAM</source>
         <extracomment>Menu item</extracomment>
         <translation>Apie IRBCAM</translation>

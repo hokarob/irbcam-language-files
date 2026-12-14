@@ -929,13 +929,13 @@ Faça login para ver a lista.</translation>
 <context>
     <name>ClipboardHelper</name>
     <message>
-        <location filename="../../../backend/utilities/src/clipboardhelper.cpp" line="22"/>
+        <location filename="../../../backend/utilities/src/clipboardhelper.cpp" line="95"/>
         <source>&apos;%1&apos; copied to clipboard</source>
         <extracomment>Notification when something is copied to clipboard. %1 = the string that was copied</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../../backend/utilities/src/clipboardhelper.cpp" line="27"/>
+        <location filename="../../../backend/utilities/src/clipboardhelper.cpp" line="100"/>
         <source>Copied to clipboard</source>
         <extracomment>Notification when something is copied to clipboard</extracomment>
         <translation type="unfinished"></translation>
@@ -3473,49 +3473,49 @@ Placeholder text in text imput: regex</extracomment>
         <translation type="obsolete">Erro de código: </translation>
     </message>
     <message>
-        <location filename="../../Irbcam.qml" line="113"/>
+        <location filename="../../Irbcam.qml" line="129"/>
         <source>Untitled</source>
         <extracomment>Header. Placeholder if the project has no name (it is not saved yet)</extracomment>
         <translation>Sem título</translation>
     </message>
     <message>
-        <location filename="../../Irbcam.qml" line="117"/>
+        <location filename="../../Irbcam.qml" line="133"/>
         <source>%1 (Read only)</source>
         <extracomment>Header: %1 = project name, &apos;read only&apos; refers to that the user does not have write permission for this project</extracomment>
         <translation>%1 (Somente leitura)</translation>
     </message>
     <message>
-        <location filename="../../Irbcam.qml" line="124"/>
+        <location filename="../../Irbcam.qml" line="140"/>
         <source>No project loaded</source>
         <extracomment>Tool tip text</extracomment>
         <translation>Nenhum projeto carregado</translation>
     </message>
     <message>
-        <location filename="../../Irbcam.qml" line="126"/>
+        <location filename="../../Irbcam.qml" line="142"/>
         <source>Currenly loded project</source>
         <extracomment>Tool tip text</extracomment>
         <translation>Projeto atualmente carregado</translation>
     </message>
     <message>
-        <location filename="../../Irbcam.qml" line="128"/>
+        <location filename="../../Irbcam.qml" line="144"/>
         <source>Contains unsaved changes</source>
         <extracomment>Tool tip text</extracomment>
         <translation>Contém alterações não salvas</translation>
     </message>
     <message>
-        <location filename="../../Irbcam.qml" line="161"/>
+        <location filename="../../Irbcam.qml" line="177"/>
         <source>Clear all</source>
         <extracomment>Button. Clear (acknowledge) all acknowledgeable messages</extracomment>
         <translation>Limpar tudo</translation>
     </message>
     <message>
-        <location filename="../../Irbcam.qml" line="387"/>
+        <location filename="../../Irbcam.qml" line="403"/>
         <source>Overwrite %1</source>
         <extracomment>Popup title. %1 = project name</extracomment>
         <translation>Sobrescrever %1</translation>
     </message>
     <message>
-        <location filename="../../Irbcam.qml" line="389"/>
+        <location filename="../../Irbcam.qml" line="405"/>
         <source>Are you sure you want to overwrite project %1?&lt;br&gt;&lt;br&gt;This project was previously saved with version %2&lt;br&gt;&lt;br&gt;If you overwrite it then it may not be possible to open it again with IRBCAM %2&lt;br&gt;&lt;br&gt;If you want to keep a copy then you can save the project with a new name</source>
         <extracomment>Popup text. %1 = project name, %2 version number</extracomment>
         <translation>Tem certeza de que deseja sobrescrever o projeto %1?&lt;br&gt;&lt;br&gt;Este projeto foi salvo anteriormente com a versão %2&lt;br&gt;&lt;br&gt;Se você sobrescrevê-lo, pode não ser possível abri-lo novamente com o IRBCAM %2&lt;br&gt;&lt;br&gt;Se quiser manter uma cópia, você pode salvar o projeto com um novo nome</translation>
@@ -5307,7 +5307,7 @@ Tooltip for to-target field</extracomment>
 <context>
     <name>Menus</name>
     <message>
-        <location filename="../../Menus.qml" line="123"/>
+        <location filename="../../Menus.qml" line="125"/>
         <source>&amp;File</source>
         <extracomment>Menu title</extracomment>
         <translation>&amp;Arquivo</translation>
@@ -5370,7 +5370,7 @@ Tooltip for to-target field</extracomment>
         <translation type="obsolete">Sair (CTRL+Q)</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="216"/>
+        <location filename="../../Menus.qml" line="218"/>
         <source>&amp;Edit</source>
         <extracomment>Menu title</extracomment>
         <translation>&amp;Editar</translation>
@@ -5386,13 +5386,13 @@ Tooltip for to-target field</extracomment>
         <translation type="vanished">Quadro de &amp;Objeto</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="240"/>
+        <location filename="../../Menus.qml" line="242"/>
         <source>&amp;Robot</source>
         <extracomment>Menu item</extracomment>
         <translation>&amp;Robô</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="257"/>
+        <location filename="../../Menus.qml" line="259"/>
         <source>&amp;Linear Track</source>
         <extracomment>Menu item</extracomment>
         <translation>Trilho &amp;Linear</translation>
@@ -5403,19 +5403,19 @@ Tooltip for to-target field</extracomment>
         <translation type="vanished">Objetos &amp;Adicionais</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="282"/>
+        <location filename="../../Menus.qml" line="284"/>
         <source>Tar&amp;gets</source>
         <extracomment>Menu item</extracomment>
         <translation>Alvos</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="429"/>
+        <location filename="../../Menus.qml" line="431"/>
         <source>User Frame</source>
         <extracomment>Checkbox to control visibility of a coordinate system</extracomment>
         <translation>Referêncial do Utilizador</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="437"/>
+        <location filename="../../Menus.qml" line="439"/>
         <source>Object Frame</source>
         <extracomment>Checkbox to control visibility of a coordinate system</extracomment>
         <translation>Referêncial do Objecto</translation>
@@ -5429,7 +5429,7 @@ Tooltip for to-target field</extracomment>
         <translation type="vanished">Mecanismo</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="445"/>
+        <location filename="../../Menus.qml" line="447"/>
         <source>Robot</source>
         <extracomment>Checkbox to control visibility of a coordinate system</extracomment>
         <translation>Robô</translation>
@@ -5443,7 +5443,7 @@ Tooltip for to-target field</extracomment>
         <translation type="obsolete">Seleccione o Robot</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="485"/>
+        <location filename="../../Menus.qml" line="487"/>
         <source>Linear Track</source>
         <extracomment>Checkbox to control visibility of a coordinate system</extracomment>
         <translation>Carril Linear</translation>
@@ -5485,13 +5485,13 @@ Tooltip for to-target field</extracomment>
         <translation type="vanished">Selecionar Tabela Linear</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="461"/>
+        <location filename="../../Menus.qml" line="463"/>
         <source>Tool</source>
         <extracomment>Checkbox to control visibility of a coordinate system</extracomment>
         <translation>Ferramentas</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="469"/>
+        <location filename="../../Menus.qml" line="471"/>
         <source>Tool Base</source>
         <extracomment>Checkbox to control visibility of a coordinate system</extracomment>
         <translation>Ferramenta estacionária</translation>
@@ -5581,7 +5581,7 @@ Tooltip for to-target field</extracomment>
         <translation type="vanished">R&amp;obô</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="249"/>
+        <location filename="../../Menus.qml" line="251"/>
         <source>&amp;Tool</source>
         <extracomment>Menu item</extracomment>
         <translation>&amp;Ferramenta</translation>
@@ -5595,7 +5595,7 @@ Tooltip for to-target field</extracomment>
         <translation type="vanished">Optimizador</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="169"/>
+        <location filename="../../Menus.qml" line="171"/>
         <source>&amp;Import Path</source>
         <extracomment>Menu item</extracomment>
         <translation>&amp;Importar Caminho</translation>
@@ -5613,7 +5613,7 @@ Tooltip for to-target field</extracomment>
         <translation type="vanished">Distância Máxima</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="126"/>
+        <location filename="../../Menus.qml" line="128"/>
         <source>&amp;New</source>
         <extracomment>Menu title</extracomment>
         <translation>&amp;Novo</translation>
@@ -5627,19 +5627,19 @@ Tooltip for to-target field</extracomment>
         <translation type="vanished">Orientação</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="42"/>
+        <location filename="../../Menus.qml" line="44"/>
         <source>New Project Wizard</source>
         <extracomment>Title of a dialog box</extracomment>
         <translation>Assistente de Novo Projeto</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="44"/>
+        <location filename="../../Menus.qml" line="46"/>
         <source>New Empty Project</source>
         <extracomment>Title of a dialog box</extracomment>
         <translation>Novo Projeto Vazio</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="46"/>
+        <location filename="../../Menus.qml" line="48"/>
         <source>This action will remove all unsaved changes in the current project
 
 Do you want to continue?</source>
@@ -5649,151 +5649,151 @@ Do you want to continue?</source>
 Deseja continuar?</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="131"/>
+        <location filename="../../Menus.qml" line="133"/>
         <source>&amp;Empty Project</source>
         <extracomment>Menu item</extracomment>
         <translation>&amp;Projeto Vazio</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="146"/>
+        <location filename="../../Menus.qml" line="148"/>
         <source>&amp;Open Project</source>
         <extracomment>Menu item</extracomment>
         <translation>&amp;Abrir Projeto</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="154"/>
+        <location filename="../../Menus.qml" line="156"/>
         <source>&amp;Save Project</source>
         <extracomment>Menu item</extracomment>
         <translation>&amp;Salvar Projeto</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="163"/>
+        <location filename="../../Menus.qml" line="165"/>
         <source>Save Project &amp;As ...</source>
         <extracomment>Menu item</extracomment>
         <translation>Salvar Projeto Como...</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="139"/>
+        <location filename="../../Menus.qml" line="141"/>
         <source>&amp;Project Wizard</source>
         <extracomment>Menu item</extracomment>
         <translation>Assistente de &amp;Projeto</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="76"/>
+        <location filename="../../Menus.qml" line="78"/>
         <source>This module contains unsaved changes</source>
         <extracomment>Tool tip text</extracomment>
         <translation>Este módulo contém alterações não salvas</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="185"/>
+        <location filename="../../Menus.qml" line="187"/>
         <source>S&amp;ettings</source>
         <extracomment>Menu item</extracomment>
         <translation>&amp;Configurações</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="192"/>
+        <location filename="../../Menus.qml" line="194"/>
         <source>Project &amp;Info</source>
         <extracomment>Menu item</extracomment>
         <translation>Projeto &amp;Info</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="221"/>
+        <location filename="../../Menus.qml" line="223"/>
         <source>&amp;Frames</source>
         <extracomment>Menu item</extracomment>
         <translation>&amp;Quadros</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="265"/>
+        <location filename="../../Menus.qml" line="267"/>
         <source>Rotary Ta&amp;ble</source>
         <extracomment>Menu item</extracomment>
         <translation>Mesa Rotativa</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="273"/>
+        <location filename="../../Menus.qml" line="275"/>
         <source>&amp;Custom Geometries</source>
         <extracomment>Menu item</extracomment>
         <translation>&amp;Geometrias Personalizadas</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="300"/>
+        <location filename="../../Menus.qml" line="302"/>
         <source>&amp;Export Options</source>
         <extracomment>Menu item</extracomment>
         <translation>&amp;Exportar Opções</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="317"/>
+        <location filename="../../Menus.qml" line="319"/>
         <source>&amp;Analyze</source>
         <extracomment>Menu title</extracomment>
         <translation>&amp;Analisar</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="320"/>
+        <location filename="../../Menus.qml" line="322"/>
         <source>&amp;Optimizer</source>
         <extracomment>Menu item</extracomment>
         <translation>&amp;Otimizador</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="331"/>
+        <location filename="../../Menus.qml" line="333"/>
         <source>&amp;View</source>
         <extracomment>Menu title</extracomment>
         <translation>&amp;Ver</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="334"/>
+        <location filename="../../Menus.qml" line="336"/>
         <source>Camera</source>
         <extracomment>Sub-menu View/Camera</extracomment>
         <translation>Câmera</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="339"/>
+        <location filename="../../Menus.qml" line="341"/>
         <source>Reset</source>
         <extracomment>Menu item: Reset camera to default location</extracomment>
         <translation>Reiniciar</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="343"/>
+        <location filename="../../Menus.qml" line="345"/>
         <source>Reset camera to default</source>
         <extracomment>Tooltip for &quot;Reset&quot;</extracomment>
         <translation>Redefinir câmera para o padrão</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="347"/>
+        <location filename="../../Menus.qml" line="349"/>
         <source>Home</source>
         <extracomment>Menu item: Reset camera to last saved location</extracomment>
         <translation>Início</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="350"/>
+        <location filename="../../Menus.qml" line="352"/>
         <source>Reset camera to last saved position</source>
         <extracomment>Tooltip for &quot;Home&quot;</extracomment>
         <translation>Redefinir câmera para a última posição salva</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="387"/>
+        <location filename="../../Menus.qml" line="389"/>
         <source>Station</source>
         <extracomment>Menu item</extracomment>
         <translation>Estação</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="399"/>
+        <location filename="../../Menus.qml" line="401"/>
         <source>2D Plot</source>
         <extracomment>Menu item</extracomment>
         <translation>Gráfico 2D</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="405"/>
+        <location filename="../../Menus.qml" line="407"/>
         <source>3D Plot</source>
         <extracomment>Menu item</extracomment>
         <translation>Gráfico 3D</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="421"/>
+        <location filename="../../Menus.qml" line="423"/>
         <source>Global</source>
         <extracomment>Checkbox to control visibility of a coordinate system</extracomment>
         <translation>Global</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="453"/>
+        <location filename="../../Menus.qml" line="455"/>
         <source>Robot Flange</source>
         <extracomment>Checkbox to control visibility of a coordinate system</extracomment>
         <translation>Flange do Robô</translation>
@@ -5804,43 +5804,43 @@ Deseja continuar?</translation>
         <translation type="vanished">Base de Ferramenta Estacionária</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="509"/>
+        <location filename="../../Menus.qml" line="511"/>
         <source>Scene Focus Point</source>
         <extracomment>Checkbox to control visibility of a coordinate system</extracomment>
         <translation>Ponto de Foco da Cena</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="477"/>
+        <location filename="../../Menus.qml" line="479"/>
         <source>Rotary Table</source>
         <extracomment>Checkbox to control visibility of a coordinate system</extracomment>
         <translation>Mesa Rotativa</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="493"/>
+        <location filename="../../Menus.qml" line="495"/>
         <source>Target</source>
         <extracomment>Checkbox to control visibility of a coordinate system</extracomment>
         <translation>Alvo</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="501"/>
+        <location filename="../../Menus.qml" line="503"/>
         <source>Path</source>
         <extracomment>Checkbox to control visibility of a coordinate system</extracomment>
         <translation>Caminho</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="521"/>
+        <location filename="../../Menus.qml" line="523"/>
         <source>No plugins are enabled</source>
         <extracomment>Tool tip to explain why plugins are greyed out</extracomment>
         <translation>Nenhum plugin está habilitado</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="549"/>
+        <location filename="../../Menus.qml" line="551"/>
         <source>This plugin does not have valid source content</source>
         <extracomment>Tool tip to explain why button is greyed out</extracomment>
         <translation>Este plugin não tem conteúdo de origem válido</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="608"/>
+        <location filename="../../Menus.qml" line="610"/>
         <source>Feedback</source>
         <extracomment>Menu item</extracomment>
         <translation>Realimentação</translation>
@@ -5854,7 +5854,7 @@ Deseja continuar?</translation>
         <translation type="vanished">Projeções Ortogonais</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="393"/>
+        <location filename="../../Menus.qml" line="395"/>
         <source>Combination View</source>
         <extracomment>Menu item</extracomment>
         <translation>Projeções Combinada</translation>
@@ -5876,7 +5876,7 @@ Deseja continuar?</translation>
         <translation type="vanished">Animar para Trás</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="528"/>
+        <location filename="../../Menus.qml" line="530"/>
         <source>&amp;Plugins</source>
         <extracomment>Menu title</extracomment>
         <translation>&amp;Plug-ins</translation>
@@ -5890,7 +5890,7 @@ Deseja continuar?</translation>
         <translation type="vanished">Este plugin não está disponível: </translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="591"/>
+        <location filename="../../Menus.qml" line="593"/>
         <source>Forum</source>
         <extracomment>Menu item</extracomment>
         <translation>Fórum</translation>
@@ -5916,7 +5916,7 @@ Deseja continuar?</translation>
         <translation type="vanished">Configurações do Plugin</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="578"/>
+        <location filename="../../Menus.qml" line="580"/>
         <source>&amp;Help</source>
         <extracomment>Menu title</extracomment>
         <translation>&amp;Ajuda</translation>
@@ -5926,7 +5926,7 @@ Deseja continuar?</translation>
         <translation type="vanished">Navegação 3D</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="416"/>
+        <location filename="../../Menus.qml" line="418"/>
         <source>Coordinate Systems</source>
         <extracomment>Menu title</extracomment>
         <translation>Sistemas de Coordenadas</translation>
@@ -5940,7 +5940,7 @@ Deseja continuar?</translation>
         <translation type="vanished">Linguagem / Unidades</translation>
     </message>
     <message>
-        <location filename="../../Menus.qml" line="602"/>
+        <location filename="../../Menus.qml" line="604"/>
         <source>About IRBCAM</source>
         <extracomment>Menu item</extracomment>
         <translation>Sobre IRBCAM</translation>
