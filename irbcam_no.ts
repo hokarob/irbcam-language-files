@@ -3423,8 +3423,8 @@ Kun UTF-8-enkodede filer er støttet</translation>
         <translation>Ustøttet filtype %1</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/importpathinterface.cpp" line="220"/>
-        <location filename="../../../backend/src/importpathinterface.cpp" line="442"/>
+        <location filename="../../../backend/src/importpathinterface.cpp" line="228"/>
+        <location filename="../../../backend/src/importpathinterface.cpp" line="450"/>
         <source>Maximum file size (%1 MB) exceeded. Current file size (after compression): %2 MB
 Larger paths can be imported by splitting the file into smaller files and using the &apos;append&apos; option</source>
         <extracomment>Error message: %1 = file size limit in megabytes, %2 = file size in megabytes</extracomment>
@@ -3433,73 +3433,73 @@ Larger paths can be imported by splitting the file into smaller files and using 
 Større baner kan importeres ved å dele opp filen i mindre filer og bruke &apos;append&apos;-alternativet</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/importpathinterface.cpp" line="244"/>
+        <location filename="../../../backend/src/importpathinterface.cpp" line="252"/>
         <source>Failed to start cloud job %1</source>
         <extracomment>Error message: %1 = file name</extracomment>
         <translation type="unfinished">Kunne ikke starte skyjobb %1</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/importpathinterface.cpp" line="275"/>
+        <location filename="../../../backend/src/importpathinterface.cpp" line="283"/>
         <source>Failed to get parsed %1 from the cloud</source>
         <extracomment>Error message: %1 = file name</extracomment>
         <translation type="unfinished">Klarte ikke å hente parset %1 fra skyen</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/importpathinterface.cpp" line="321"/>
+        <location filename="../../../backend/src/importpathinterface.cpp" line="329"/>
         <source>The number of decimal places used in the file %1 is %2 (low numeric precision).</source>
         <extracomment>Warning message. %1 = file name, %2 = number</extracomment>
         <translation type="unfinished">Antall desimalplasser som brukes i filen %1 er %2 (lav numerisk presisjon).</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/importpathinterface.cpp" line="342"/>
+        <location filename="../../../backend/src/importpathinterface.cpp" line="350"/>
         <source>%1 targets are filtered out from the file %2: they are closer than the minimum distance threshold of %3 mm.</source>
         <extracomment>Warning message. %1 = file name, %2 = number</extracomment>
         <translation type="unfinished">%1 mål er filtrert ut fra filen %2: de er nærmere enn minimumsavstandsgrensen på %3 mm.</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/importpathinterface.cpp" line="354"/>
+        <location filename="../../../backend/src/importpathinterface.cpp" line="362"/>
         <source>%1 target is filtered out from the file %2: it is closer than the minimum distance threshold of %3 mm.</source>
         <extracomment>Warning message. %1 = file name, %2 = number</extracomment>
         <translation type="unfinished">%1-målet filtreres ut fra filen %2: det er nærmere enn minimumsavstandsterskelen på %3 mm.</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/importpathinterface.cpp" line="375"/>
+        <location filename="../../../backend/src/importpathinterface.cpp" line="383"/>
         <source>Failed to import file %1</source>
         <extracomment>Error message. %1 = file name</extracomment>
         <translation type="unfinished">Kunne ikke importere fil %1</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/importpathinterface.cpp" line="383"/>
+        <location filename="../../../backend/src/importpathinterface.cpp" line="391"/>
         <source>Path imported from %1</source>
         <extracomment>Notification. %1 = file name</extracomment>
         <translation type="unfinished">Bane importert fra %1</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/importpathinterface.cpp" line="459"/>
+        <location filename="../../../backend/src/importpathinterface.cpp" line="467"/>
         <source>Failed to upload file %1</source>
         <extracomment>Error message: %1 = file name</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../../backend/src/importpathinterface.cpp" line="505"/>
+        <location filename="../../../backend/src/importpathinterface.cpp" line="513"/>
         <source>Failed to confirm that the path was saved to the cloud (the path may or may not have been saved)</source>
         <extracomment>Error message</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../../backend/src/importpathinterface.cpp" line="582"/>
+        <location filename="../../../backend/src/importpathinterface.cpp" line="590"/>
         <source>Failed to get path %1</source>
         <extracomment>Error message: %1 = file name</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../../backend/src/importpathinterface.cpp" line="675"/>
+        <location filename="../../../backend/src/importpathinterface.cpp" line="683"/>
         <source>Failed to delete path %1</source>
         <extracomment>Error message: %1 = file name</extracomment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../../backend/src/importpathinterface.cpp" line="693"/>
+        <location filename="../../../backend/src/importpathinterface.cpp" line="701"/>
         <source>Path %1 was deleted from the cloud</source>
         <extracomment>Status message: %1= path name</extracomment>
         <translation type="unfinished"></translation>
@@ -7518,55 +7518,55 @@ Høyreklikk for å se tilgjengelige alternativer for å fylle ut banen</translat
 <context>
     <name>PathModel</name>
     <message>
-        <location filename="../../../backend/src/pathmodel.cpp" line="1804"/>
+        <location filename="../../../backend/src/pathmodel.cpp" line="1812"/>
         <source>Failed to import CSV file</source>
         <extracomment>Error message. Failed to import path from CSV file</extracomment>
         <translation>Kunne ikke importere CSV-fil</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/pathmodel.cpp" line="1810"/>
+        <location filename="../../../backend/src/pathmodel.cpp" line="1818"/>
         <source>Path imported from CSV</source>
         <extracomment>Status message</extracomment>
         <translation>Bane importert fra CSV</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/pathmodel.cpp" line="1827"/>
+        <location filename="../../../backend/src/pathmodel.cpp" line="1835"/>
         <source>Failed to parse JSON file</source>
         <extracomment>Error message</extracomment>
         <translation>Kunne ikke analysere JSON fil</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/pathmodel.cpp" line="1852"/>
+        <location filename="../../../backend/src/pathmodel.cpp" line="1860"/>
         <source>Failed to load path</source>
         <extracomment>Error message</extracomment>
         <translation>Kunne ikke laste bane</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/pathmodel.cpp" line="1858"/>
+        <location filename="../../../backend/src/pathmodel.cpp" line="1866"/>
         <source>Path loaded</source>
         <extracomment>Status message</extracomment>
         <translation>Bane lastet</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/pathmodel.cpp" line="2426"/>
+        <location filename="../../../backend/src/pathmodel.cpp" line="2434"/>
         <source>Copied target</source>
         <extracomment>Notification message</extracomment>
         <translation>Kopiert mål</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/pathmodel.cpp" line="2431"/>
+        <location filename="../../../backend/src/pathmodel.cpp" line="2439"/>
         <source>Copied %1 targets</source>
         <extracomment>Notification message: %1 = number of targets copied</extracomment>
         <translation>Kopiert %1 baner</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/pathmodel.cpp" line="2472"/>
+        <location filename="../../../backend/src/pathmodel.cpp" line="2480"/>
         <source>Copied path</source>
         <extracomment>Notification message</extracomment>
         <translation>Kopiert bane</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/pathmodel.cpp" line="2477"/>
+        <location filename="../../../backend/src/pathmodel.cpp" line="2485"/>
         <source>Copied %1 paths</source>
         <extracomment>Notification message: %1 = number of paths copied</extracomment>
         <translation>Kopiert %1 baner</translation>
@@ -7762,7 +7762,7 @@ Placeholder text until an icon has been selected</extracomment>
 <context>
     <name>PoseEditor</name>
     <message>
-        <location filename="../../Controls/PoseEditor.qml" line="163"/>
+        <location filename="../../Controls/PoseEditor.qml" line="178"/>
         <source>Position</source>
         <extracomment>Physical position of an object</extracomment>
         <translation>Posisjon</translation>
@@ -7783,7 +7783,7 @@ Placeholder text until an icon has been selected</extracomment>
         <translation type="vanished">Z posisjon (mm)</translation>
     </message>
     <message>
-        <location filename="../../Controls/PoseEditor.qml" line="258"/>
+        <location filename="../../Controls/PoseEditor.qml" line="273"/>
         <source>Rotation</source>
         <extracomment>Physical rotation of an object</extracomment>
         <translation>Rotasjon</translation>
@@ -7819,145 +7819,145 @@ Placeholder text until an icon has been selected</extracomment>
         <translation type="vanished">Rullevinkel (°)</translation>
     </message>
     <message>
-        <location filename="../../Controls/PoseEditor.qml" line="97"/>
+        <location filename="../../Controls/PoseEditor.qml" line="112"/>
         <source>Relative to</source>
         <extracomment>label next to a drop-down menu</extracomment>
         <translation>Relativ til</translation>
     </message>
     <message>
-        <location filename="../../Controls/PoseEditor.qml" line="107"/>
+        <location filename="../../Controls/PoseEditor.qml" line="122"/>
         <source>Invalid frame</source>
         <extracomment>Element in a drop-down menu for choosing relative coordinate frame</extracomment>
         <translation>Ugyldig ramme</translation>
     </message>
     <message>
-        <location filename="../../Controls/PoseEditor.qml" line="109"/>
+        <location filename="../../Controls/PoseEditor.qml" line="124"/>
         <source>Global origin</source>
         <extracomment>Element in a drop-down menu for choosing relative coordinate frame</extracomment>
         <translation>Globalt nullpunkt</translation>
     </message>
     <message>
-        <location filename="../../Controls/PoseEditor.qml" line="111"/>
+        <location filename="../../Controls/PoseEditor.qml" line="126"/>
         <source>Robot base</source>
         <extracomment>Element in a drop-down menu for choosing relative coordinate frame</extracomment>
         <translation>Robotbase</translation>
     </message>
     <message>
-        <location filename="../../Controls/PoseEditor.qml" line="113"/>
+        <location filename="../../Controls/PoseEditor.qml" line="128"/>
         <source>User frame</source>
         <extracomment>Element in a drop-down menu for choosing relative coordinate frame</extracomment>
         <translation>Brukerkoordinatsystem</translation>
     </message>
     <message>
-        <location filename="../../Controls/PoseEditor.qml" line="115"/>
+        <location filename="../../Controls/PoseEditor.qml" line="130"/>
         <source>Object frame</source>
         <extracomment>Element in a drop-down menu for choosing relative coordinate frame</extracomment>
         <translation>Objektkoordinatsystem</translation>
     </message>
     <message>
-        <location filename="../../Controls/PoseEditor.qml" line="117"/>
+        <location filename="../../Controls/PoseEditor.qml" line="132"/>
         <source>Tool frame</source>
         <extracomment>Element in a drop-down menu for choosing relative coordinate frame</extracomment>
         <translation>Verktøy</translation>
     </message>
     <message>
-        <location filename="../../Controls/PoseEditor.qml" line="119"/>
+        <location filename="../../Controls/PoseEditor.qml" line="134"/>
         <source>Rotary table frame</source>
         <extracomment>Element in a drop-down menu for choosing relative coordinate frame</extracomment>
         <translation>Roterende bordramme</translation>
     </message>
     <message>
-        <location filename="../../Controls/PoseEditor.qml" line="121"/>
+        <location filename="../../Controls/PoseEditor.qml" line="136"/>
         <source>Linear track frame</source>
         <extracomment>Element in a drop-down menu for choosing relative coordinate frame</extracomment>
         <translation>Lineær skinneramme</translation>
     </message>
     <message>
-        <location filename="../../Controls/PoseEditor.qml" line="123"/>
+        <location filename="../../Controls/PoseEditor.qml" line="138"/>
         <source>Robot flange frame</source>
         <extracomment>Element in a drop-down menu for choosing relative coordinate frame</extracomment>
         <translation>Robotflensramme</translation>
     </message>
     <message>
-        <location filename="../../Controls/PoseEditor.qml" line="125"/>
+        <location filename="../../Controls/PoseEditor.qml" line="140"/>
         <source>Stationary tool base frame</source>
         <extracomment>Element in a drop-down menu for choosing relative coordinate frame</extracomment>
         <translation>Stasjonær verktøybaseramme</translation>
     </message>
     <message>
-        <location filename="../../Controls/PoseEditor.qml" line="142"/>
+        <location filename="../../Controls/PoseEditor.qml" line="157"/>
         <source>Reset</source>
         <extracomment>Referring to resetting pose</extracomment>
         <translation>Nullstill</translation>
     </message>
     <message>
-        <location filename="../../Controls/PoseEditor.qml" line="149"/>
+        <location filename="../../Controls/PoseEditor.qml" line="164"/>
         <source>Reset pose</source>
         <extracomment>Tool tip explaining that a button is to reset the pose</extracomment>
         <translation>Tilbakestill pose</translation>
     </message>
     <message>
-        <location filename="../../Controls/PoseEditor.qml" line="186"/>
+        <location filename="../../Controls/PoseEditor.qml" line="201"/>
         <source>mm</source>
         <extracomment>Unit millimetres</extracomment>
         <translation>mm</translation>
     </message>
     <message>
-        <location filename="../../Controls/PoseEditor.qml" line="232"/>
+        <location filename="../../Controls/PoseEditor.qml" line="247"/>
         <source>Y offset is not supported!</source>
         <extracomment>tooltip: Y offset is not supported!</extracomment>
         <translation>Y-forskyvning støttes ikke!</translation>
     </message>
     <message>
-        <location filename="../../Controls/PoseEditor.qml" line="278"/>
+        <location filename="../../Controls/PoseEditor.qml" line="293"/>
         <source>Yaw angle</source>
         <extracomment>Tait-Bryan rotation type</extracomment>
         <translation>Girvinkel</translation>
     </message>
     <message>
-        <location filename="../../Controls/PoseEditor.qml" line="294"/>
+        <location filename="../../Controls/PoseEditor.qml" line="309"/>
         <source>Pitch angle</source>
         <extracomment>Tait-Bryan rotation type</extracomment>
         <translation>Stigningsvinkel</translation>
     </message>
     <message>
-        <location filename="../../Controls/PoseEditor.qml" line="310"/>
+        <location filename="../../Controls/PoseEditor.qml" line="325"/>
         <source>Roll angle</source>
         <extracomment>Tait-Bryan rotation type</extracomment>
         <translation>Rullevinkel</translation>
     </message>
     <message>
-        <location filename="../../Controls/PoseEditor.qml" line="324"/>
+        <location filename="../../Controls/PoseEditor.qml" line="339"/>
         <source>Normalize</source>
         <extracomment>Referring to normalising a quaternion</extracomment>
         <translation>Normaliser</translation>
     </message>
     <message>
-        <location filename="../../Controls/PoseEditor.qml" line="331"/>
+        <location filename="../../Controls/PoseEditor.qml" line="346"/>
         <source>Normalize quaternions</source>
         <extracomment>Tool tip explaining that a button is to normalise quaternions</extracomment>
         <translation>Normaliser kvaternion</translation>
     </message>
     <message>
-        <location filename="../../Controls/PoseEditor.qml" line="344"/>
+        <location filename="../../Controls/PoseEditor.qml" line="359"/>
         <source>Quaternion scalar</source>
         <extracomment>Tool tip explaining referring to a quaternion component</extracomment>
         <translation>Skalarkomponent</translation>
     </message>
     <message>
-        <location filename="../../Controls/PoseEditor.qml" line="360"/>
+        <location filename="../../Controls/PoseEditor.qml" line="375"/>
         <source>Quaternion i</source>
         <extracomment>Tool tip explaining referring to a quaternion component</extracomment>
         <translation>i-komponent</translation>
     </message>
     <message>
-        <location filename="../../Controls/PoseEditor.qml" line="376"/>
+        <location filename="../../Controls/PoseEditor.qml" line="391"/>
         <source>Quaternion j</source>
         <extracomment>Tool tip explaining referring to a quaternion component</extracomment>
         <translation>j-komponent</translation>
     </message>
     <message>
-        <location filename="../../Controls/PoseEditor.qml" line="392"/>
+        <location filename="../../Controls/PoseEditor.qml" line="407"/>
         <source>Quaternion k</source>
         <extracomment>Tool tip explaining referring to a quaternion component</extracomment>
         <translation>k-komponent</translation>
