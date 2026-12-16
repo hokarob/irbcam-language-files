@@ -6028,55 +6028,55 @@ Rechtsklicken, um verfügbare Optionen zum Füllen des Pfades anzuzeigen</transl
 <context>
     <name>PathModel</name>
     <message>
-        <location filename="../../../backend/src/pathmodel.cpp" line="1812"/>
+        <location filename="../../../backend/src/pathmodel.cpp" line="1797"/>
         <source>Failed to import CSV file</source>
         <extracomment>Error message. Failed to import path from CSV file</extracomment>
         <translation>Fehler beim Importieren der CSV-Datei</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/pathmodel.cpp" line="1818"/>
+        <location filename="../../../backend/src/pathmodel.cpp" line="1803"/>
         <source>Path imported from CSV</source>
         <extracomment>Status message</extracomment>
         <translation>Pfad aus CSV importiert</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/pathmodel.cpp" line="1835"/>
+        <location filename="../../../backend/src/pathmodel.cpp" line="1820"/>
         <source>Failed to parse JSON file</source>
         <extracomment>Error message</extracomment>
         <translation>Fehler beim Parsen der JSON-Datei</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/pathmodel.cpp" line="1860"/>
+        <location filename="../../../backend/src/pathmodel.cpp" line="1845"/>
         <source>Failed to load path</source>
         <extracomment>Error message</extracomment>
         <translation>Fehler beim Laden des Pfades</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/pathmodel.cpp" line="1866"/>
+        <location filename="../../../backend/src/pathmodel.cpp" line="1851"/>
         <source>Path loaded</source>
         <extracomment>Status message</extracomment>
         <translation>Pfad geladen</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/pathmodel.cpp" line="2434"/>
+        <location filename="../../../backend/src/pathmodel.cpp" line="2419"/>
         <source>Copied target</source>
         <extracomment>Notification message</extracomment>
         <translation>Ziel kopiert</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/pathmodel.cpp" line="2439"/>
+        <location filename="../../../backend/src/pathmodel.cpp" line="2424"/>
         <source>Copied %1 targets</source>
         <extracomment>Notification message: %1 = number of targets copied</extracomment>
         <translation>%1 Ziele kopiert</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/pathmodel.cpp" line="2480"/>
+        <location filename="../../../backend/src/pathmodel.cpp" line="2465"/>
         <source>Copied path</source>
         <extracomment>Notification message</extracomment>
         <translation>Kopierter Pfad</translation>
     </message>
     <message>
-        <location filename="../../../backend/src/pathmodel.cpp" line="2485"/>
+        <location filename="../../../backend/src/pathmodel.cpp" line="2470"/>
         <source>Copied %1 paths</source>
         <extracomment>Notification message: %1 = number of paths copied</extracomment>
         <translation>%1 Pfade kopiert</translation>
@@ -9841,7 +9841,7 @@ Button. Import custom tool</extracomment>
         <translation>mm</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="104"/>
+        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="101"/>
         <source>Tool</source>
         <extracomment>prefix for text</extracomment>
         <translation>Werkzeug</translation>
@@ -9852,7 +9852,7 @@ Button. Import custom tool</extracomment>
         <translation type="obsolete">Name</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="221"/>
+        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="210"/>
         <source>No tool selected</source>
         <extracomment>Button: Shown when no tool is selected</extracomment>
         <translation>Kein Werkzeug ausgewählt</translation>
@@ -9913,121 +9913,121 @@ Button. Import custom tool</extracomment>
         <translation type="obsolete">Quaternion k</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="281"/>
+        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="270"/>
         <source>Tool Type</source>
         <extracomment>Label over input field</extracomment>
         <translation>Werkzeugtyp</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="293"/>
+        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="282"/>
         <source>Invalid type</source>
         <extracomment>Dropdown menu display text showing invalid selection.</extracomment>
         <translation>Ungültiger Typ</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="308"/>
+        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="297"/>
         <source>Weldgun</source>
         <extracomment>Dropdown menu item.</extracomment>
         <translation>Schweißpistole</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="303"/>
+        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="292"/>
         <source>Spindle</source>
         <extracomment>Dropdown menu item.</extracomment>
         <translation>Spindel</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="211"/>
+        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="200"/>
         <source>Mesh</source>
         <extracomment>Label for a button, select mesh</extracomment>
         <translation>Mesh</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="239"/>
+        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="228"/>
         <source>Number</source>
         <extracomment>Label for text fields</extracomment>
         <translation>Nummer</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="257"/>
+        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="246"/>
         <source>Tool number</source>
         <extracomment>Tool tip</extracomment>
         <translation>Werkzeugnummer</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="269"/>
+        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="258"/>
         <source>TCP</source>
         <extracomment>Collapsible section: In this section the user will adjust position and scale of the object</extracomment>
         <translation>Werkzeugmittelpunkt</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="298"/>
+        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="287"/>
         <source>Generic/Analog</source>
         <extracomment>Dropdown menu item.</extracomment>
         <translation>Generisch/Analog</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="313"/>
+        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="302"/>
         <source>On/Off</source>
         <extracomment>Dropdown menu item.</extracomment>
         <translation>Ein/Aus</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="318"/>
+        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="307"/>
         <source>Passive</source>
         <extracomment>Dropdown menu item.</extracomment>
         <translation>Passiv</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="333"/>
+        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="322"/>
         <source>Show mesh</source>
         <extracomment>Checkbox. checked = show mesh, unchecked = hide mesh</extracomment>
         <translation>Netz anzeigen</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="339"/>
+        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="328"/>
         <source>Transparent</source>
         <extracomment>Checkbox. checked = semi-transparent mesh, unchecked = opaque mesh</extracomment>
         <translation>Transparent</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="351"/>
+        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="340"/>
         <source>Base</source>
         <extracomment>Collapsible section: In this section the user will adjust position and scale of the object</extracomment>
         <translation>Basis</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="365"/>
+        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="354"/>
         <source>Generic Tool</source>
         <extracomment>Collapsible section. Contains options for generic tool</extracomment>
         <translation>Allgemeines Werkzeug</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="374"/>
+        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="363"/>
         <source>Diameter</source>
         <extracomment>Label for text field. Adjust generic tool diameter</extracomment>
         <translation>Durchmesser</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="379"/>
+        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="368"/>
         <source>Cone length</source>
         <extracomment>Label for text field. Adjust cone length on the generic tool</extracomment>
         <translation>Kegellänge</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="384"/>
+        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="373"/>
         <source>Color</source>
         <extracomment>Label for button. Adjust generic tool colour</extracomment>
         <translation>Farbe</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="496"/>
+        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="485"/>
         <source>CoG</source>
         <extracomment>Label for text field. Centre of Gravity</extracomment>
         <translation>Schwerpunkt</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="498"/>
+        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="487"/>
         <source>Centre of Gravity</source>
         <extracomment>Tool-tip for CoG</extracomment>
         <translation>Schwerpunkt</translation>
@@ -10038,31 +10038,31 @@ Button. Import custom tool</extracomment>
         <translation type="vanished">Farbe auswählen</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="431"/>
+        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="420"/>
         <source>Export Data</source>
         <extracomment>Collapsible section. Contains options for export data</extracomment>
         <translation>Daten exportieren</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="444"/>
+        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="433"/>
         <source>Export Name</source>
         <extracomment>Label for text field. weight</extracomment>
         <translation>Exportname</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="453"/>
+        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="442"/>
         <source>Tool Export Name</source>
         <extracomment>Placeholder for when no tool export name has been entered</extracomment>
         <translation>Name des Werkzeugexports</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="472"/>
+        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="461"/>
         <source>Weight</source>
         <extracomment>Label for text field. weight</extracomment>
         <translation>Gewicht</translation>
     </message>
     <message>
-        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="484"/>
+        <location filename="../../Sidebar/Assets/ToolEditorDelegate.qml" line="473"/>
         <source>kg</source>
         <extracomment>Unit: millimetres</extracomment>
         <translation>kg</translation>
