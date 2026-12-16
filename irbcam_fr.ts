@@ -4126,58 +4126,76 @@ Veuillez enregistrer votre travail et recharger la page dès que possible</trans
         <translation>Options</translation>
     </message>
     <message>
-        <location filename="../../Popups/IrbcamSettings.qml" line="93"/>
+        <location filename="../../Popups/IrbcamSettings.qml" line="97"/>
         <source>User Interface</source>
         <extracomment>Collapsible section: Settings related to the user interface</extracomment>
         <translation>Interface utilisateur</translation>
     </message>
     <message>
-        <location filename="../../Popups/IrbcamSettings.qml" line="117"/>
+        <location filename="../../Popups/IrbcamSettings.qml" line="121"/>
         <source>Auto Save</source>
         <extracomment>Collapsible section: Settings related to auto saving</extracomment>
         <translation>Sauvegarde automatique</translation>
     </message>
     <message>
-        <location filename="../../Popups/IrbcamSettings.qml" line="138"/>
+        <location filename="../../Popups/IrbcamSettings.qml" line="142"/>
         <source>Auto save interval</source>
         <extracomment>Dropdown menu: Select interval for auto save</extracomment>
         <translation>Intervalle de sauvegarde automatique</translation>
     </message>
     <message>
-        <location filename="../../Popups/IrbcamSettings.qml" line="155"/>
+        <location filename="../../Popups/IrbcamSettings.qml" line="159"/>
         <source>5 min</source>
         <extracomment>Dropdown menu item: time interval in minutes</extracomment>
         <translation>5 min</translation>
     </message>
     <message>
-        <location filename="../../Popups/IrbcamSettings.qml" line="160"/>
+        <location filename="../../Popups/IrbcamSettings.qml" line="164"/>
         <source>10 min</source>
         <extracomment>Dropdown menu item: time interval in minutes</extracomment>
         <translation>10 min</translation>
     </message>
     <message>
-        <location filename="../../Popups/IrbcamSettings.qml" line="165"/>
+        <location filename="../../Popups/IrbcamSettings.qml" line="169"/>
         <source>15 min</source>
         <extracomment>Dropdown menu item: time interval in minutes</extracomment>
         <translation>15 min</translation>
     </message>
     <message>
-        <location filename="../../Popups/IrbcamSettings.qml" line="170"/>
+        <location filename="../../Popups/IrbcamSettings.qml" line="174"/>
         <source>30 min</source>
         <extracomment>Dropdown menu item: time interval in minutes</extracomment>
         <translation>30 min</translation>
     </message>
     <message>
-        <location filename="../../Popups/IrbcamSettings.qml" line="190"/>
+        <location filename="../../Popups/IrbcamSettings.qml" line="194"/>
         <source>Plugins</source>
         <extracomment>Collapsible section: Settings related to plugins</extracomment>
         <translation>Plugins</translation>
     </message>
     <message>
-        <location filename="../../Popups/IrbcamSettings.qml" line="203"/>
+        <location filename="../../Popups/IrbcamSettings.qml" line="207"/>
         <source>Station</source>
         <extracomment>Collapsible section: Settings related to station</extracomment>
         <translation>Station</translation>
+    </message>
+    <message>
+        <location filename="../../Popups/IrbcamSettings.qml" line="372"/>
+        <source>Min</source>
+        <extracomment>Header. Refers to a minimum value</extracomment>
+        <translation type="unfinished">Min</translation>
+    </message>
+    <message>
+        <location filename="../../Popups/IrbcamSettings.qml" line="378"/>
+        <source>Max</source>
+        <extracomment>Header. Refers to a maximum value</extracomment>
+        <translation type="unfinished">Max</translation>
+    </message>
+    <message>
+        <location filename="../../Popups/IrbcamSettings.qml" line="399"/>
+        <source>Joint %1</source>
+        <extracomment>Label for text field. %1 = joint number</extracomment>
+        <translation type="unfinished">Articulation %1</translation>
     </message>
     <message>
         <source>Simulation Speeds</source>
@@ -4185,103 +4203,99 @@ Veuillez enregistrer votre travail et recharger la page dès que possible</trans
         <translation type="vanished">Vitesses de simulation</translation>
     </message>
     <message>
-        <location filename="../../Popups/IrbcamSettings.qml" line="229"/>
+        <location filename="../../Popups/IrbcamSettings.qml" line="233"/>
         <source>Feed speed for rapid movements (mm/s)</source>
         <extracomment>Tool tip for rapid speed input</extracomment>
         <translation>Vitesse d&apos;avance pour mouvements rapides (mm/s)</translation>
     </message>
     <message>
-        <location filename="../../Popups/IrbcamSettings.qml" line="253"/>
+        <location filename="../../Popups/IrbcamSettings.qml" line="257"/>
         <source>Feed speed for cutting movement (mm/s)</source>
         <extracomment>Tool tip for cuttin speed input</extracomment>
         <translation>Vitesse d&apos;avance pour le mouvement de coupe (mm/s)</translation>
     </message>
     <message>
-        <location filename="../../Popups/IrbcamSettings.qml" line="275"/>
+        <location filename="../../Popups/IrbcamSettings.qml" line="279"/>
         <source>Reorientation speed</source>
         <extracomment>Setting for how fast the robot should rotate the tool of the position is constant</extracomment>
         <translation>Vitesse de réorientation</translation>
     </message>
     <message>
-        <location filename="../../Popups/IrbcamSettings.qml" line="277"/>
+        <location filename="../../Popups/IrbcamSettings.qml" line="281"/>
         <source>Angular speed when rotating tool (°/s)</source>
         <extracomment>Tool tip for reorientation speed input</extracomment>
         <translation>Vitesse angulaire lors de la rotation de l&apos;outil (°/s)</translation>
     </message>
     <message>
-        <location filename="../../Popups/IrbcamSettings.qml" line="300"/>
+        <location filename="../../Popups/IrbcamSettings.qml" line="304"/>
         <source>Rotary table speed</source>
         <extracomment>Setting for rotary table speed</extracomment>
         <translation>Vitesse de la table rotative</translation>
     </message>
     <message>
-        <location filename="../../Popups/IrbcamSettings.qml" line="302"/>
+        <location filename="../../Popups/IrbcamSettings.qml" line="306"/>
         <source>Angular speed of rotary table (°/s)</source>
         <extracomment>Tool tip for rotary table speed input</extracomment>
         <translation>Vitesse angulaire de la table rotative (°/s)</translation>
     </message>
     <message>
-        <location filename="../../Popups/IrbcamSettings.qml" line="324"/>
+        <location filename="../../Popups/IrbcamSettings.qml" line="328"/>
         <source>Linear track speed</source>
         <extracomment>Setting for linear track speed</extracomment>
         <translation>Vitesse de la piste linéaire</translation>
     </message>
     <message>
-        <location filename="../../Popups/IrbcamSettings.qml" line="326"/>
+        <location filename="../../Popups/IrbcamSettings.qml" line="330"/>
         <source>Speed of linear track (mm/s)</source>
         <extracomment>Tool tip for linear track speed input</extracomment>
         <translation>Vitesse du rail linéaire (mm/s)</translation>
     </message>
     <message>
-        <location filename="../../Popups/IrbcamSettings.qml" line="378"/>
         <source>Set all revolute joints (deg)</source>
         <extracomment>Referring to setting all limit values at once</extracomment>
-        <translation>Modifier toutes les articulations rotatives (deg)</translation>
+        <translation type="vanished">Modifier toutes les articulations rotatives (deg)</translation>
     </message>
     <message>
-        <location filename="../../Popups/IrbcamSettings.qml" line="407"/>
         <source>Set all linear joints (mm)</source>
         <extracomment>Referring to setting all limit values at once</extracomment>
-        <translation>Modifier toutes les articulations linéaires (mm)</translation>
+        <translation type="vanished">Modifier toutes les articulations linéaires (mm)</translation>
     </message>
     <message>
-        <location filename="../../Popups/IrbcamSettings.qml" line="443"/>
         <source>Joint %1 (mm)</source>
         <extracomment>Label for text field. %1 = joint number</extracomment>
-        <translation>Articulation %1 (mm)</translation>
+        <translation type="vanished">Articulation %1 (mm)</translation>
     </message>
     <message>
-        <location filename="../../Popups/IrbcamSettings.qml" line="445"/>
         <source>Joint %1 (°)</source>
         <extracomment>Label for text field. %1 = joint number</extracomment>
-        <translation>Articulation %1 (°)</translation>
+        <translation type="vanished">Articulation %1 (°)</translation>
     </message>
     <message>
-        <location filename="../../Popups/IrbcamSettings.qml" line="480"/>
+        <location filename="../../Popups/IrbcamSettings.qml" line="460"/>
         <source>Max Joint Step</source>
         <extracomment>Collapsible setcion within station settings: Max Joint Step</extracomment>
         <translation>Pas Maximal d&apos;Articulation</translation>
     </message>
     <message>
-        <location filename="../../Popups/IrbcamSettings.qml" line="488"/>
+        <location filename="../../Popups/IrbcamSettings.qml" line="468"/>
         <source>To Cartesian target</source>
         <extracomment>Setting for maximum joint step to Cartesian target</extracomment>
         <translation>Vers cible cartésienne</translation>
     </message>
     <message>
-        <location filename="../../Popups/IrbcamSettings.qml" line="490"/>
+        <location filename="../../Popups/IrbcamSettings.qml" line="470"/>
         <source>Maximum joint step to Cartesian target (deg)</source>
         <extracomment>Tool tip for maximum joint step to Cartesian target input</extracomment>
         <translation>Pas maximal articulaire vers la cible cartésienne (deg)</translation>
     </message>
     <message>
-        <location filename="../../Popups/IrbcamSettings.qml" line="513"/>
+        <location filename="../../Popups/IrbcamSettings.qml" line="493"/>
         <source>To joint target</source>
         <extracomment>Setting for maximum joint step to Joint target</extracomment>
         <translation>À la cible articulaire</translation>
     </message>
     <message>
-        <location filename="../../Popups/IrbcamSettings.qml" line="515"/>
+        <location filename="../../Popups/IrbcamSettings.qml" line="495"/>
         <source>Maximum joint step to joint target, should be greater than or equal to maximum joint step to Cartesian target (deg)</source>
         <extracomment>Tool tip for maximum joint step to Joint target input</extracomment>
         <translation>Le pas articulaire maximum vers la cible articulaire doit être supérieur ou égal au pas articulaire maximum vers la cible cartésienne (deg)</translation>
@@ -4327,37 +4341,37 @@ Veuillez enregistrer votre travail et recharger la page dès que possible</trans
         <translation type="vanished">Décalage Z du sol par rapport au repère de coordonnées global (mm)</translation>
     </message>
     <message>
-        <location filename="../../Popups/IrbcamSettings.qml" line="227"/>
+        <location filename="../../Popups/IrbcamSettings.qml" line="231"/>
         <source>Rapid speed</source>
         <extracomment>Setting for rapid movement speed</extracomment>
         <translation>Vitesse de déplacement</translation>
     </message>
     <message>
-        <location filename="../../Popups/IrbcamSettings.qml" line="103"/>
+        <location filename="../../Popups/IrbcamSettings.qml" line="107"/>
         <source>Show welcome messsage</source>
         <extracomment>Referring to the welcome popup for new users</extracomment>
         <translation>Afficher le message de bienvenue</translation>
     </message>
     <message>
-        <location filename="../../Popups/IrbcamSettings.qml" line="124"/>
+        <location filename="../../Popups/IrbcamSettings.qml" line="128"/>
         <source>Enable auto save project</source>
         <extracomment>Checkbox: Select to enable auto saving</extracomment>
         <translation>Activer les sauvegardes automatiques pour ce projet</translation>
     </message>
     <message>
-        <location filename="../../Popups/IrbcamSettings.qml" line="213"/>
+        <location filename="../../Popups/IrbcamSettings.qml" line="217"/>
         <source>Changes to station settings are not saved automatically. They are saved in the station and therefore saved and loaded with the project</source>
         <extracomment>Clarification on what station settings are</extracomment>
         <translation>Les modifications de paramètres des la station ne sont pas sauvegardés automatiquement. Ils sont sauvegardés dans la station et donc sauvegardés et chargés avec le projet</translation>
     </message>
     <message>
-        <location filename="../../Popups/IrbcamSettings.qml" line="219"/>
+        <location filename="../../Popups/IrbcamSettings.qml" line="223"/>
         <source>Speeds</source>
         <extracomment>Collapsible setcion within station settings: Speed related settings</extracomment>
         <translation>Vitesses</translation>
     </message>
     <message>
-        <location filename="../../Popups/IrbcamSettings.qml" line="251"/>
+        <location filename="../../Popups/IrbcamSettings.qml" line="255"/>
         <source>Cutting speed</source>
         <extracomment>Setting for cutting movement speed</extracomment>
         <translation>Vitesse de coupe</translation>
@@ -4368,24 +4382,20 @@ Veuillez enregistrer votre travail et recharger la page dès que possible</trans
         <translation type="vanished">Vitesse de réorientation (deg/s)</translation>
     </message>
     <message>
-        <location filename="../../Popups/IrbcamSettings.qml" line="350"/>
+        <location filename="../../Popups/IrbcamSettings.qml" line="354"/>
         <source>Distance to Joint Limits</source>
         <extracomment>Collapsible setcion within station settings: Reduction of allowed joint space</extracomment>
         <translation>Distance limite des articulations</translation>
     </message>
     <message>
-        <location filename="../../Popups/IrbcamSettings.qml" line="387"/>
-        <location filename="../../Popups/IrbcamSettings.qml" line="416"/>
         <source>Value</source>
         <extracomment>Placeholder for when no value is entered</extracomment>
-        <translation>Valeur</translation>
+        <translation type="vanished">Valeur</translation>
     </message>
     <message>
-        <location filename="../../Popups/IrbcamSettings.qml" line="398"/>
-        <location filename="../../Popups/IrbcamSettings.qml" line="427"/>
         <source>Set</source>
         <extracomment>Button to set values</extracomment>
-        <translation>Appliquer</translation>
+        <translation type="vanished">Appliquer</translation>
     </message>
 </context>
 <context>
@@ -4409,19 +4419,19 @@ Veuillez enregistrer votre travail et recharger la page dès que possible</trans
 <context>
     <name>JointViewer</name>
     <message>
-        <location filename="../../Views/JointViewer.qml" line="99"/>
+        <location filename="../../Views/JointViewer.qml" line="97"/>
         <source>Robot Joints</source>
         <extracomment>Title. This is the top left drawer in the station view, where the user can see the joint angles</extracomment>
         <translation>Articulations du robot</translation>
     </message>
     <message>
-        <location filename="../../Views/JointViewer.qml" line="101"/>
+        <location filename="../../Views/JointViewer.qml" line="99"/>
         <source>No joints to show</source>
         <extracomment>Label. Only visible if no robot, linear track or rotary table is selected</extracomment>
         <translation>Auncune articulation à afficher</translation>
     </message>
     <message>
-        <location filename="../../Views/JointViewer.qml" line="137"/>
+        <location filename="../../Views/JointViewer.qml" line="135"/>
         <source>Joint %1</source>
         <extracomment>Slider. %1 = joint number</extracomment>
         <translation>Articulation %1</translation>
@@ -7170,37 +7180,37 @@ Placeholder text until an icon has been selected</extracomment>
 <context>
     <name>PopupItem</name>
     <message>
-        <location filename="../../Popups/PopupItem.qml" line="97"/>
+        <location filename="../../Popups/PopupItem.qml" line="111"/>
         <source>This module contains unsaved changes</source>
         <extracomment>Tool tip: &apos;module&apos; in this case refers to a particular popup. For example the &apos;Export Robot Code&apos; popup or the &apos;Settings&apos; popup</extracomment>
         <translation>Ce module contient des modifications non enregistrées</translation>
     </message>
     <message>
-        <location filename="../../Popups/PopupItem.qml" line="134"/>
+        <location filename="../../Popups/PopupItem.qml" line="148"/>
         <source>Cancel</source>
         <extracomment>Button text: Cancel operation</extracomment>
         <translation>Annuler</translation>
     </message>
     <message>
-        <location filename="../../Popups/PopupItem.qml" line="136"/>
+        <location filename="../../Popups/PopupItem.qml" line="150"/>
         <source>Back</source>
         <extracomment>Button text: Go back to previous page</extracomment>
         <translation>Retour</translation>
     </message>
     <message>
-        <location filename="../../Popups/PopupItem.qml" line="152"/>
+        <location filename="../../Popups/PopupItem.qml" line="166"/>
         <source>Finish</source>
         <extracomment>Button text: Finish operation</extracomment>
         <translation>Terminer</translation>
     </message>
     <message>
-        <location filename="../../Popups/PopupItem.qml" line="154"/>
+        <location filename="../../Popups/PopupItem.qml" line="168"/>
         <source>Next</source>
         <extracomment>Button text: Go to next page</extracomment>
         <translation>Suivant</translation>
     </message>
     <message>
-        <location filename="../../Popups/PopupItem.qml" line="156"/>
+        <location filename="../../Popups/PopupItem.qml" line="170"/>
         <source>Ok</source>
         <extracomment>Button text</extracomment>
         <translation>Ok</translation>
@@ -7905,7 +7915,7 @@ Column name. Refers to which date the items were modified</extracomment>
 <context>
     <name>RobotDataInterface</name>
     <message>
-        <location filename="../../../backend/src/robotdatainterface.cpp" line="418"/>
+        <location filename="../../../backend/src/robotdatainterface.cpp" line="422"/>
         <source>%1 has been activated</source>
         <extracomment>Status message: %1 = name</extracomment>
         <translation>%1 a été activé</translation>
