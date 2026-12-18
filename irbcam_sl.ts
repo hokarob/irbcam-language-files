@@ -3739,49 +3739,49 @@ Tool tip for text field.</extracomment>
 <context>
     <name>Irbcam</name>
     <message>
-        <location filename="../../Irbcam.qml" line="129"/>
+        <location filename="../../Irbcam.qml" line="169"/>
         <source>Untitled</source>
         <extracomment>Header. Placeholder if the project has no name (it is not saved yet)</extracomment>
         <translation>Brez naslova</translation>
     </message>
     <message>
-        <location filename="../../Irbcam.qml" line="133"/>
+        <location filename="../../Irbcam.qml" line="173"/>
         <source>%1 (Read only)</source>
         <extracomment>Header: %1 = project name, &apos;read only&apos; refers to that the user does not have write permission for this project</extracomment>
         <translation>%1 (Samo za branje)</translation>
     </message>
     <message>
-        <location filename="../../Irbcam.qml" line="140"/>
+        <location filename="../../Irbcam.qml" line="180"/>
         <source>No project loaded</source>
         <extracomment>Tool tip text</extracomment>
         <translation>Noben projekt ni naložen</translation>
     </message>
     <message>
-        <location filename="../../Irbcam.qml" line="142"/>
+        <location filename="../../Irbcam.qml" line="182"/>
         <source>Currenly loded project</source>
         <extracomment>Tool tip text</extracomment>
         <translation>Trenutno naložen projekt</translation>
     </message>
     <message>
-        <location filename="../../Irbcam.qml" line="144"/>
+        <location filename="../../Irbcam.qml" line="184"/>
         <source>Contains unsaved changes</source>
         <extracomment>Tool tip text</extracomment>
         <translation>Vsebuje neshranjene spremembe</translation>
     </message>
     <message>
-        <location filename="../../Irbcam.qml" line="177"/>
+        <location filename="../../Irbcam.qml" line="216"/>
         <source>Clear all</source>
         <extracomment>Button. Clear (acknowledge) all acknowledgeable messages</extracomment>
         <translation>Počisti vse</translation>
     </message>
     <message>
-        <location filename="../../Irbcam.qml" line="403"/>
+        <location filename="../../Irbcam.qml" line="443"/>
         <source>Overwrite %1</source>
         <extracomment>Popup title. %1 = project name</extracomment>
         <translation>Prepiši %1</translation>
     </message>
     <message>
-        <location filename="../../Irbcam.qml" line="405"/>
+        <location filename="../../Irbcam.qml" line="445"/>
         <source>Are you sure you want to overwrite project %1?&lt;br&gt;&lt;br&gt;This project was previously saved with version %2&lt;br&gt;&lt;br&gt;If you overwrite it then it may not be possible to open it again with IRBCAM %2&lt;br&gt;&lt;br&gt;If you want to keep a copy then you can save the project with a new name</source>
         <extracomment>Popup text. %1 = project name, %2 version number</extracomment>
         <translation>Ali ste prepričani, da želite prepisati projekt %1?&lt;br&gt;&lt;br&gt;Ta projekt je bil prej shranjen z različico %2&lt;br&gt;&lt;br&gt;Če ga boste prepisali, potem morda ne bo več mogoče odpreti z IRBCAM %2&lt;br&gt;&lt;br&gt;Če želite obdržati kopijo, potem lahko shranite projekt z novim imenom</translation>
@@ -6338,73 +6338,73 @@ Dropdown menu item: Select operating mode for rotary table</extracomment>
 <context>
     <name>Overlay3D</name>
     <message>
-        <location filename="../../Views/Overlay3D.qml" line="72"/>
+        <location filename="../../Views/Overlay3D.qml" line="76"/>
         <source>3D view navigation</source>
         <extracomment>Info card title</extracomment>
         <translation>3D navigacija pogleda</translation>
     </message>
     <message>
-        <location filename="../../Views/Overlay3D.qml" line="75"/>
+        <location filename="../../Views/Overlay3D.qml" line="79"/>
         <source>Hide 3D view navigation</source>
         <extracomment>Info card tooltip when expanded</extracomment>
         <translation>Skrij navigacijo 3D pogleda</translation>
     </message>
     <message>
-        <location filename="../../Views/Overlay3D.qml" line="77"/>
+        <location filename="../../Views/Overlay3D.qml" line="81"/>
         <source>Show 3D view navigation</source>
         <extracomment>Info card tooltip when collapsed</extracomment>
         <translation>Prikaži navigacijo 3D pogleda</translation>
     </message>
     <message>
-        <location filename="../../Views/Overlay3D.qml" line="81"/>
+        <location filename="../../Views/Overlay3D.qml" line="85"/>
         <source>Rotate view</source>
         <extracomment>Info card action</extracomment>
         <translation>Zavrti pogled</translation>
     </message>
     <message>
-        <location filename="../../Views/Overlay3D.qml" line="83"/>
+        <location filename="../../Views/Overlay3D.qml" line="87"/>
         <source>Left click + drag</source>
         <extracomment>Info card operation: Rotate view</extracomment>
         <translation>Levi klik + povleci</translation>
     </message>
     <message>
-        <location filename="../../Views/Overlay3D.qml" line="87"/>
+        <location filename="../../Views/Overlay3D.qml" line="91"/>
         <source>Pan view</source>
         <extracomment>Info card action</extracomment>
         <translation>Pan pogled</translation>
     </message>
     <message>
-        <location filename="../../Views/Overlay3D.qml" line="89"/>
+        <location filename="../../Views/Overlay3D.qml" line="93"/>
         <source>Right click + drag</source>
         <extracomment>Info card operation: Pan view</extracomment>
         <translation>Desni klik + povleci</translation>
     </message>
     <message>
-        <location filename="../../Views/Overlay3D.qml" line="93"/>
+        <location filename="../../Views/Overlay3D.qml" line="97"/>
         <source>Zoom in/out</source>
         <extracomment>Info card action</extracomment>
         <translation>Povečaj/pomanjšaj</translation>
     </message>
     <message>
-        <location filename="../../Views/Overlay3D.qml" line="95"/>
+        <location filename="../../Views/Overlay3D.qml" line="99"/>
         <source>Mouse wheel</source>
         <extracomment>Info card operation: Zoom in/out</extracomment>
         <translation>Mišji kolešček</translation>
     </message>
     <message>
-        <location filename="../../Views/Overlay3D.qml" line="99"/>
+        <location filename="../../Views/Overlay3D.qml" line="103"/>
         <source>Select target</source>
         <extracomment>Info card action</extracomment>
         <translation>Izberi cilj</translation>
     </message>
     <message>
-        <location filename="../../Views/Overlay3D.qml" line="101"/>
+        <location filename="../../Views/Overlay3D.qml" line="105"/>
         <source>Left click on target</source>
         <extracomment>Info card operation: Select target</extracomment>
         <translation>Levi klik na cilj</translation>
     </message>
     <message>
-        <location filename="../../Views/Overlay3D.qml" line="103"/>
+        <location filename="../../Views/Overlay3D.qml" line="107"/>
         <source>Only available if &apos;Visualization Settings&apos; → &apos;Targets&apos; is enabled</source>
         <extracomment>Info card detail: Select target</extracomment>
         <translation>Na voljo samo, če je omogočeno &apos;Visualization Settings&apos; → &apos;Targets&apos;</translation>
